@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:24:46.487Z",
+ "updated": "2026-12-17T23:52:18.343Z",
  "sources": {
   "snowpack": "USDA NRCS SNOTEL",
   "forecast": "National Weather Service"
@@ -382,8 +382,8 @@
    "lat": 39.01467,
    "lon": -107.04933,
    "forecast": {
-    "d1_5": 15,
-    "d6_7": 1.5,
+    "d1_5": 15.2,
+    "d6_7": 1.3,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0147&lon=-107.0493"
    },
    "inputs": {
@@ -430,8 +430,8 @@
    "lat": 38.48864,
    "lon": -106.33967,
    "forecast": {
-    "d1_5": 4.3,
-    "d6_7": 0.6,
+    "d1_5": 4.4,
+    "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=38.4886&lon=-106.3397"
    },
    "inputs": {
@@ -478,8 +478,8 @@
    "lat": 37.89168,
    "lon": -107.71389,
    "forecast": {
-    "d1_5": 8.6,
-    "d6_7": 0.9,
+    "d1_5": 8.7,
+    "d6_7": 0.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.8917&lon=-107.7139"
    },
    "inputs": {
@@ -526,8 +526,8 @@
    "lat": 37.47903,
    "lon": -106.80234,
    "forecast": {
-    "d1_5": 9,
-    "d6_7": 0.7,
+    "d1_5": 9.2,
+    "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.4790&lon=-106.8023"
    },
    "inputs": {
@@ -768,8 +768,8 @@
    "lat": 42.52516,
    "lon": -110.66148,
    "forecast": {
-    "d1_5": 5.1,
-    "d6_7": 0.1,
+    "d1_5": 5.2,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.5252&lon=-110.6615"
    },
    "inputs": {
@@ -864,7 +864,7 @@
    "lat": 44.67881,
    "lon": -107.5811,
    "forecast": {
-    "d1_5": 1.9,
+    "d1_5": 1.8,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.6788&lon=-107.5811"
    },
@@ -937,7 +937,7 @@
    "lat": 44.10772,
    "lon": -103.97688,
    "forecast": {
-    "d1_5": 0.3,
+    "d1_5": 0.2,
     "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.1077&lon=-103.9769"
    },
@@ -1003,21 +1003,21 @@
       12,
       12
      ],
-     "pct": 71
+     "pct": 75
     }
    ],
    "av": "gnfac",
    "lat": 45.06235,
    "lon": -109.94488,
    "forecast": {
-    "d1_5": 20.5,
+    "d1_5": 20.4,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0624&lon=-109.9449"
    },
    "inputs": {
     "depth": 25.6,
     "gain": 3.6,
-    "pct": 58
+    "pct": 59
    },
    "score": 57,
    "verdict": "trail"
@@ -1349,7 +1349,7 @@
    "lon": -115.70457,
    "forecast": {
     "d1_5": 21.6,
-    "d6_7": 0.9,
+    "d6_7": 1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.4575&lon=-115.7046"
    },
    "inputs": {
@@ -1445,7 +1445,7 @@
    "lon": -116.13253,
    "forecast": {
     "d1_5": 18,
-    "d6_7": 1.1,
+    "d6_7": 1.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0431&lon=-116.1325"
    },
    "inputs": {
@@ -1492,8 +1492,8 @@
    "lat": 42.0505,
    "lon": -111.6012,
    "forecast": {
-    "d1_5": 6.5,
-    "d6_7": 0.1,
+    "d1_5": 6.6,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.0505&lon=-111.6012"
    },
    "inputs": {
@@ -1540,8 +1540,8 @@
    "lat": 41.89833,
    "lon": -111.62957,
    "forecast": {
-    "d1_5": 6.1,
-    "d6_7": 0.1,
+    "d1_5": 6.2,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
    },
    "inputs": {
