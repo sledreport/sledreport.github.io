@@ -1,0 +1,1699 @@
+{
+ "updated": "2026-12-17T22:14:06.546Z",
+ "sample": true,
+ "sources": {
+  "snowpack": "USDA NRCS SNOTEL",
+  "forecast": "National Weather Service"
+ },
+ "problems": [
+  "lookout-pass forecast: ENOENT: no such file or directory, open '/home/claude/sledcheck-site/test/fixtures/https_api_weather_gov_gridpoints_TST_lookout_pass'"
+ ],
+ "areas": [
+  {
+   "id": "rabbit-ears",
+   "name": "Rabbit Ears Pass",
+   "state": "CO",
+   "sub": "East of Steamboat Springs",
+   "stations": [
+    {
+     "id": "709:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 709",
+     "elev": 8659,
+     "lat": 40.37,
+     "lon": -106.68,
+     "depth": [
+      3,
+      3,
+      2,
+      7,
+      11,
+      11,
+      11,
+      11,
+      13,
+      13,
+      20,
+      20,
+      19,
+      19
+     ],
+     "pct": 80
+    },
+    {
+     "id": "825:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 825",
+     "elev": 8701,
+     "lat": 40.37,
+     "lon": -106.68,
+     "depth": [
+      4,
+      4,
+      3,
+      2,
+      1,
+      1,
+      2,
+      2,
+      5,
+      5,
+      11,
+      10,
+      10,
+      17
+     ],
+     "pct": 89
+    }
+   ],
+   "av": "caic",
+   "lat": 40.37,
+   "lon": -106.68,
+   "forecast": {
+    "d1_5": 6.1,
+    "d6_7": 2.7,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.3700&lon=-106.6800"
+   },
+   "inputs": {
+    "depth": 18,
+    "gain": 11.5,
+    "pct": 85
+   },
+   "score": 50,
+   "verdict": "wait"
+  },
+  {
+   "id": "cameron-pass",
+   "name": "Cameron Pass",
+   "state": "CO",
+   "sub": "Highway 14 west of Fort Collins",
+   "stations": [
+    {
+     "id": "551:CO:SNTL",
+     "w": 1,
+     "name": "Test 551",
+     "elev": 9123,
+     "lat": 40.533,
+     "lon": -105.887,
+     "depth": [
+      17,
+      17,
+      17,
+      22,
+      22,
+      28,
+      29,
+      34,
+      39,
+      39,
+      41,
+      41,
+      42,
+      42
+     ],
+     "pct": 76
+    }
+   ],
+   "av": "caic",
+   "lat": 40.533,
+   "lon": -105.887,
+   "forecast": {
+    "d1_5": 1.5,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.5330&lon=-105.8870"
+   },
+   "inputs": {
+    "depth": 42,
+    "gain": 13,
+    "pct": 76
+   },
+   "score": 63,
+   "verdict": "trail"
+  },
+  {
+   "id": "grand-lake",
+   "name": "Grand Lake",
+   "state": "CO",
+   "sub": "Stillwater and Willow Creek Pass",
+   "stations": [
+    {
+     "id": "869:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 869",
+     "elev": 9574,
+     "lat": 40.3,
+     "lon": -106.05,
+     "depth": [
+      3,
+      5,
+      5,
+      5,
+      5,
+      5,
+      7,
+      6,
+      14,
+      14,
+      16,
+      16,
+      16,
+      15
+     ],
+     "pct": 86
+    },
+    {
+     "id": "793:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 793",
+     "elev": 9584,
+     "lat": 40.3,
+     "lon": -106.05,
+     "depth": [
+      1,
+      1,
+      1,
+      1,
+      9,
+      9,
+      9,
+      9,
+      14,
+      14,
+      14,
+      15,
+      15,
+      18
+     ],
+     "pct": 65
+    }
+   ],
+   "av": "caic",
+   "lat": 40.3,
+   "lon": -106.05,
+   "forecast": {
+    "d1_5": 12.8,
+    "d6_7": 1.7,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.3000&lon=-106.0500"
+   },
+   "inputs": {
+    "depth": 16.5,
+    "gain": 8.5,
+    "pct": 76
+   },
+   "score": 51,
+   "verdict": "wait"
+  },
+  {
+   "id": "vail-pass",
+   "name": "Vail Pass",
+   "state": "CO",
+   "sub": "Shrine Pass and Camp Hale",
+   "stations": [
+    {
+     "id": "842:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 842",
+     "elev": 8934,
+     "lat": 39.55,
+     "lon": -106.2,
+     "depth": [
+      23,
+      23,
+      28,
+      28,
+      28,
+      27,
+      27,
+      27,
+      29,
+      29,
+      30,
+      35,
+      34,
+      33
+     ],
+     "pct": 84
+    },
+    {
+     "id": "415:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 415",
+     "elev": 9248,
+     "lat": 39.55,
+     "lon": -106.2,
+     "depth": [
+      16,
+      16,
+      15,
+      15,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      13,
+      15,
+      14
+     ],
+     "pct": 77
+    }
+   ],
+   "av": "caic",
+   "lat": 39.55,
+   "lon": -106.2,
+   "forecast": {
+    "d1_5": 8.1,
+    "d6_7": 4.9,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=39.5500&lon=-106.2000"
+   },
+   "inputs": {
+    "depth": 23.5,
+    "gain": 3,
+    "pct": 81
+   },
+   "score": 51,
+   "verdict": "wait"
+  },
+  {
+   "id": "grand-mesa",
+   "name": "Grand Mesa",
+   "state": "CO",
+   "sub": "East of Grand Junction",
+   "stations": [
+    {
+     "id": "622:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 622",
+     "elev": 9499,
+     "lat": 39.05,
+     "lon": -108.05,
+     "depth": [
+      34,
+      36,
+      35,
+      34,
+      34,
+      34,
+      34,
+      34,
+      33,
+      33,
+      40,
+      40,
+      44,
+      43
+     ],
+     "pct": 91
+    },
+    {
+     "id": "682:CO:SNTL",
+     "w": 0.5,
+     "name": "Test 682",
+     "elev": 8808,
+     "lat": 39.05,
+     "lon": -108.05,
+     "depth": [
+      34,
+      34,
+      34,
+      42,
+      42,
+      42,
+      42,
+      41,
+      41,
+      41,
+      41,
+      41,
+      41,
+      40
+     ],
+     "pct": 88
+    }
+   ],
+   "av": "caic",
+   "lat": 39.05,
+   "lon": -108.05,
+   "forecast": {
+    "d1_5": 8.9,
+    "d6_7": 3.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=39.0500&lon=-108.0500"
+   },
+   "inputs": {
+    "depth": 41.5,
+    "gain": 4.5,
+    "pct": 90
+   },
+   "score": 68,
+   "verdict": "trail"
+  },
+  {
+   "id": "crested-butte",
+   "name": "Crested Butte",
+   "state": "CO",
+   "sub": "Kebler and Schofield Pass",
+   "stations": [
+    {
+     "id": "737:CO:SNTL",
+     "w": 1,
+     "name": "Test 737",
+     "elev": 8298,
+     "lat": 39,
+     "lon": -107.05,
+     "depth": [
+      43,
+      43,
+      43,
+      43,
+      43,
+      43,
+      47,
+      47,
+      47,
+      47,
+      47,
+      47,
+      47,
+      47
+     ],
+     "pct": 87
+    }
+   ],
+   "av": "caic",
+   "lat": 39,
+   "lon": -107.05,
+   "forecast": {
+    "d1_5": 6.7,
+    "d6_7": 7.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=39.0000&lon=-107.0500"
+   },
+   "inputs": {
+    "depth": 47,
+    "gain": 0,
+    "pct": 87
+   },
+   "score": 69,
+   "verdict": "trail"
+  },
+  {
+   "id": "monarch-pass",
+   "name": "Monarch Pass",
+   "state": "CO",
+   "sub": "West of Salida",
+   "stations": [
+    {
+     "id": "701:CO:SNTL",
+     "w": 1,
+     "name": "Test 701",
+     "elev": 8537,
+     "lat": 38.4888,
+     "lon": -106.3397,
+     "depth": [
+      21,
+      21,
+      21,
+      23,
+      23,
+      27,
+      26,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      23
+     ],
+     "pct": 99
+    }
+   ],
+   "av": "caic",
+   "lat": 38.4888,
+   "lon": -106.3397,
+   "forecast": {
+    "d1_5": 11.1,
+    "d6_7": 2.1,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=38.4888&lon=-106.3397"
+   },
+   "inputs": {
+    "depth": 23,
+    "gain": 0,
+    "pct": 99
+   },
+   "score": 52,
+   "verdict": "wait"
+  },
+  {
+   "id": "red-mountain",
+   "name": "Silverton",
+   "state": "CO",
+   "sub": "Red Mountain Pass",
+   "stations": [
+    {
+     "id": "713:CO:SNTL",
+     "w": 1,
+     "name": "Test 713",
+     "elev": 9441,
+     "lat": 37.8917,
+     "lon": -107.7139,
+     "depth": [
+      26,
+      25,
+      25,
+      25,
+      25,
+      25,
+      25,
+      24,
+      24,
+      24,
+      31,
+      30,
+      30,
+      30
+     ],
+     "pct": 82
+    }
+   ],
+   "av": "caic",
+   "lat": 37.8917,
+   "lon": -107.7139,
+   "forecast": {
+    "d1_5": 4.1,
+    "d6_7": 4.1,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=37.8917&lon=-107.7139"
+   },
+   "inputs": {
+    "depth": 30,
+    "gain": 5,
+    "pct": 82
+   },
+   "score": 53,
+   "verdict": "wait"
+  },
+  {
+   "id": "wolf-creek",
+   "name": "Wolf Creek Pass",
+   "state": "CO",
+   "sub": "Between Pagosa Springs and South Fork",
+   "stations": [
+    {
+     "id": "874:CO:SNTL",
+     "w": 1,
+     "name": "Test 874",
+     "elev": 8998,
+     "lat": 37.479,
+     "lon": -106.8023,
+     "depth": [
+      21,
+      25,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      28,
+      28,
+      28,
+      27
+     ],
+     "pct": 87
+    }
+   ],
+   "av": "caic",
+   "lat": 37.479,
+   "lon": -106.8023,
+   "forecast": {
+    "d1_5": 10.6,
+    "d6_7": 1.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=37.4790&lon=-106.8023"
+   },
+   "inputs": {
+    "depth": 27,
+    "gain": 3,
+    "pct": 87
+   },
+   "score": 54,
+   "verdict": "wait"
+  },
+  {
+   "id": "snowy-range",
+   "name": "Snowy Range",
+   "state": "WY",
+   "sub": "Medicine Bow, west of Laramie",
+   "stations": [
+    {
+     "id": "367:WY:SNTL",
+     "w": 0.5,
+     "name": "Test 367",
+     "elev": 9246,
+     "lat": 41.36,
+     "lon": -106.2,
+     "depth": [
+      11,
+      10,
+      10,
+      13,
+      13,
+      12,
+      12,
+      12,
+      11,
+      11,
+      15,
+      17,
+      23,
+      23
+     ],
+     "pct": 101
+    },
+    {
+     "id": "668:WY:SNTL",
+     "w": 0.5,
+     "name": "Test 668",
+     "elev": 8190,
+     "lat": 41.36,
+     "lon": -106.2,
+     "depth": [
+      13,
+      13,
+      12,
+      14,
+      14,
+      14,
+      20,
+      20,
+      20,
+      20,
+      28,
+      36,
+      36,
+      35
+     ],
+     "pct": 58
+    }
+   ],
+   "av": null,
+   "lat": 41.36,
+   "lon": -106.2,
+   "forecast": {
+    "d1_5": 10,
+    "d6_7": 2.9,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3600&lon=-106.2000"
+   },
+   "inputs": {
+    "depth": 29,
+    "gain": 13,
+    "pct": 80
+   },
+   "score": 64,
+   "verdict": "trail"
+  },
+  {
+   "id": "sierra-madre",
+   "name": "Sierra Madre",
+   "state": "WY",
+   "sub": "Battle Pass, west of Encampment",
+   "stations": [
+    {
+     "id": "732:WY:SNTL",
+     "w": 1,
+     "name": "Test 732",
+     "elev": 8163,
+     "lat": 41.1117,
+     "lon": -107.1706,
+     "depth": [
+      22,
+      22,
+      22,
+      23,
+      30,
+      30,
+      29,
+      28,
+      27,
+      27,
+      39,
+      38,
+      38,
+      37
+     ],
+     "pct": 95
+    }
+   ],
+   "av": null,
+   "lat": 41.1117,
+   "lon": -107.1706,
+   "forecast": {
+    "d1_5": 10.8,
+    "d6_7": 3.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=41.1117&lon=-107.1706"
+   },
+   "inputs": {
+    "depth": 37,
+    "gain": 8,
+    "pct": 95
+   },
+   "score": 70,
+   "verdict": "go"
+  },
+  {
+   "id": "togwotee",
+   "name": "Togwotee Pass",
+   "state": "WY",
+   "sub": "Between Dubois and Moran",
+   "stations": [
+    {
+     "id": "822:WY:SNTL",
+     "w": 1,
+     "name": "Test 822",
+     "elev": 9629,
+     "lat": 43.75,
+     "lon": -110.06,
+     "depth": [
+      24,
+      24,
+      29,
+      28,
+      28,
+      28,
+      33,
+      33,
+      32,
+      32,
+      32,
+      38,
+      42,
+      42
+     ],
+     "pct": 86
+    }
+   ],
+   "av": "btac",
+   "lat": 43.75,
+   "lon": -110.06,
+   "forecast": {
+    "d1_5": 4.1,
+    "d6_7": 2.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=43.7500&lon=-110.0600"
+   },
+   "inputs": {
+    "depth": 42,
+    "gain": 9,
+    "pct": 86
+   },
+   "score": 66,
+   "verdict": "trail"
+  },
+  {
+   "id": "greys-river",
+   "name": "Greys River",
+   "state": "WY",
+   "sub": "Star Valley and Alpine",
+   "stations": [
+    {
+     "id": "779:WY:SNTL",
+     "w": 0.5,
+     "name": "Test 779",
+     "elev": 8683,
+     "lat": 42.9,
+     "lon": -110.75,
+     "depth": [
+      42,
+      42,
+      42,
+      46,
+      51,
+      50,
+      50,
+      49,
+      49,
+      49,
+      53,
+      53,
+      53,
+      53
+     ],
+     "pct": 96
+    },
+    {
+     "id": "353:WY:SNTL",
+     "w": 0.5,
+     "name": "Test 353",
+     "elev": 9302,
+     "lat": 42.9,
+     "lon": -110.75,
+     "depth": [
+      34,
+      34,
+      33,
+      37,
+      37,
+      41,
+      41,
+      40,
+      40,
+      40,
+      44,
+      43,
+      42,
+      42
+     ],
+     "pct": 55
+    }
+   ],
+   "av": "btac",
+   "lat": 42.9,
+   "lon": -110.75,
+   "forecast": {
+    "d1_5": 11.9,
+    "d6_7": 2.8,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=42.9000&lon=-110.7500"
+   },
+   "inputs": {
+    "depth": 47.5,
+    "gain": 2,
+    "pct": 76
+   },
+   "score": 71,
+   "verdict": "go"
+  },
+  {
+   "id": "lander",
+   "name": "Lander",
+   "state": "WY",
+   "sub": "Louis Lake and South Pass",
+   "stations": [
+    {
+     "id": "826:WY:SNTL",
+     "w": 1,
+     "name": "Test 826",
+     "elev": 9281,
+     "lat": 42.6953,
+     "lon": -108.8957,
+     "depth": [
+      36,
+      36,
+      38,
+      37,
+      37,
+      37,
+      37,
+      39,
+      42,
+      42,
+      49,
+      52,
+      51,
+      58
+     ],
+     "pct": 82
+    }
+   ],
+   "av": null,
+   "lat": 42.6953,
+   "lon": -108.8957,
+   "forecast": {
+    "d1_5": 4.7,
+    "d6_7": 0.3,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=42.6953&lon=-108.8957"
+   },
+   "inputs": {
+    "depth": 58,
+    "gain": 21,
+    "pct": 82
+   },
+   "score": 77,
+   "verdict": "go"
+  },
+  {
+   "id": "bighorns",
+   "name": "Bighorns",
+   "state": "WY",
+   "sub": "Burgess Junction",
+   "stations": [
+    {
+     "id": "358:WY:SNTL",
+     "w": 1,
+     "name": "Test 358",
+     "elev": 9433,
+     "lat": 44.8,
+     "lon": -107.6,
+     "depth": [
+      44,
+      43,
+      43,
+      45,
+      44,
+      43,
+      48,
+      49,
+      49,
+      49,
+      53,
+      52,
+      52,
+      51
+     ],
+     "pct": 87
+    }
+   ],
+   "av": null,
+   "lat": 44.8,
+   "lon": -107.6,
+   "forecast": {
+    "d1_5": 14.6,
+    "d6_7": 0.4,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.8000&lon=-107.6000"
+   },
+   "inputs": {
+    "depth": 51,
+    "gain": 3,
+    "pct": 87
+   },
+   "score": 75,
+   "verdict": "go"
+  },
+  {
+   "id": "black-hills",
+   "name": "Black Hills",
+   "state": "SD",
+   "sub": "Spearfish Canyon and Lead",
+   "stations": [
+    {
+     "id": "354:SD:SNTL",
+     "w": 0.5,
+     "name": "Test 354",
+     "elev": 9032,
+     "lat": 44.2,
+     "lon": -103.8,
+     "depth": [
+      33,
+      33,
+      32,
+      32,
+      32,
+      38,
+      37,
+      36,
+      35,
+      35,
+      34,
+      34,
+      35,
+      35
+     ],
+     "pct": 83
+    },
+    {
+     "id": "920:SD:SNTL",
+     "w": 0.5,
+     "name": "Test 920",
+     "elev": 8426,
+     "lat": 44.2,
+     "lon": -103.8,
+     "depth": [
+      30,
+      36,
+      36,
+      41,
+      41,
+      47,
+      49,
+      49,
+      49,
+      49,
+      48,
+      54,
+      54,
+      53
+     ],
+     "pct": 72
+    }
+   ],
+   "av": null,
+   "lat": 44.2,
+   "lon": -103.8,
+   "forecast": {
+    "d1_5": 7.7,
+    "d6_7": 0.4,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.2000&lon=-103.8000"
+   },
+   "inputs": {
+    "depth": 44,
+    "gain": 2,
+    "pct": 78
+   },
+   "score": 62,
+   "verdict": "trail"
+  },
+  {
+   "id": "cooke-city",
+   "name": "Cooke City",
+   "state": "MT",
+   "sub": "Northeast corner of Yellowstone",
+   "stations": [
+    {
+     "id": "480:MT:SNTL",
+     "w": 0.8,
+     "name": "Test 480",
+     "elev": 9222,
+     "lat": 45,
+     "lon": -109.9,
+     "depth": [
+      12,
+      12,
+      12,
+      11,
+      10,
+      16,
+      16,
+      16,
+      17,
+      17,
+      17,
+      17,
+      17,
+      17
+     ],
+     "pct": 104
+    },
+    {
+     "id": "670:MT:SNTL",
+     "w": 0.2,
+     "name": "Test 670",
+     "elev": 9243,
+     "lat": 45,
+     "lon": -109.9,
+     "depth": [
+      19,
+      23,
+      27,
+      27,
+      27,
+      27,
+      27,
+      26,
+      26,
+      26,
+      25,
+      25,
+      25,
+      26
+     ],
+     "pct": 93
+    }
+   ],
+   "av": "gnfac",
+   "lat": 45,
+   "lon": -109.9,
+   "forecast": {
+    "d1_5": 5.4,
+    "d6_7": 4.4,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=45.0000&lon=-109.9000"
+   },
+   "inputs": {
+    "depth": 18.8,
+    "gain": 0.8,
+    "pct": 102
+   },
+   "score": 45,
+   "verdict": "wait"
+  },
+  {
+   "id": "west-yellowstone",
+   "name": "West Yellowstone",
+   "state": "MT",
+   "sub": "Madison Plateau and Two Top",
+   "stations": [
+    {
+     "id": "609:MT:SNTL",
+     "w": 0.7,
+     "name": "Test 609",
+     "elev": 8782,
+     "lat": 44.6,
+     "lon": -111.1,
+     "depth": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      21,
+      21,
+      25,
+      24,
+      24,
+      23,
+      23,
+      23,
+      23
+     ],
+     "pct": 93
+    },
+    {
+     "id": "924:MT:SNTL",
+     "w": 0.3,
+     "name": "Test 924",
+     "elev": 9692,
+     "lat": 44.6,
+     "lon": -111.1,
+     "depth": [
+      16,
+      16,
+      19,
+      21,
+      21,
+      20,
+      19,
+      21,
+      21,
+      21,
+      30,
+      30,
+      29,
+      35
+     ],
+     "pct": 62
+    }
+   ],
+   "av": "gnfac",
+   "lat": 44.6,
+   "lon": -111.1,
+   "forecast": {
+    "d1_5": 5,
+    "d6_7": 3.3,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.6000&lon=-111.1000"
+   },
+   "inputs": {
+    "depth": 26.6,
+    "gain": 6.2,
+    "pct": 84
+   },
+   "score": 52,
+   "verdict": "wait"
+  },
+  {
+   "id": "big-sky",
+   "name": "Big Sky",
+   "state": "MT",
+   "sub": "Gallatin Canyon and Taylor Fork",
+   "stations": [
+    {
+     "id": "590:MT:SNTL",
+     "w": 1,
+     "name": "Test 590",
+     "elev": 9395,
+     "lat": 45.27,
+     "lon": -111.43,
+     "depth": [
+      25,
+      25,
+      25,
+      28,
+      28,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      34,
+      37,
+      37
+     ],
+     "pct": 60
+    }
+   ],
+   "av": "gnfac",
+   "lat": 45.27,
+   "lon": -111.43,
+   "forecast": {
+    "d1_5": 12,
+    "d6_7": 1.8,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=45.2700&lon=-111.4300"
+   },
+   "inputs": {
+    "depth": 37,
+    "gain": 7,
+    "pct": 60
+   },
+   "score": 63,
+   "verdict": "trail"
+  },
+  {
+   "id": "seeley-lake",
+   "name": "Seeley Lake",
+   "state": "MT",
+   "sub": "Seeley-Swan valley",
+   "stations": [
+    {
+     "id": "667:MT:SNTL",
+     "w": 1,
+     "name": "Test 667",
+     "elev": 8553,
+     "lat": 47.2726,
+     "lon": -113.7563,
+     "depth": [
+      3,
+      9,
+      9,
+      11,
+      11,
+      11,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      23,
+      22
+     ],
+     "pct": 100
+    }
+   ],
+   "av": "wcmac",
+   "lat": 47.2726,
+   "lon": -113.7563,
+   "forecast": {
+    "d1_5": 15.1,
+    "d6_7": 3.9,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=47.2726&lon=-113.7563"
+   },
+   "inputs": {
+    "depth": 22,
+    "gain": 7,
+    "pct": 100
+   },
+   "score": 63,
+   "verdict": "trail"
+  },
+  {
+   "id": "island-park",
+   "name": "Island Park",
+   "state": "ID",
+   "sub": "Two Top and the Plateau",
+   "stations": [
+    {
+     "id": "860:ID:SNTL",
+     "w": 0.6,
+     "name": "Test 860",
+     "elev": 9260,
+     "lat": 44.4,
+     "lon": -111.4,
+     "depth": [
+      15,
+      14,
+      14,
+      14,
+      14,
+      14,
+      15,
+      15,
+      15,
+      15,
+      22,
+      22,
+      23,
+      22
+     ],
+     "pct": 63
+    },
+    {
+     "id": "546:ID:SNTL",
+     "w": 0.4,
+     "name": "Test 546",
+     "elev": 8670,
+     "lat": 44.4,
+     "lon": -111.4,
+     "depth": [
+      13,
+      12,
+      12,
+      12,
+      15,
+      15,
+      14,
+      13,
+      13,
+      13,
+      12,
+      12,
+      12,
+      12
+     ],
+     "pct": 90
+    }
+   ],
+   "av": "gnfac",
+   "lat": 44.4,
+   "lon": -111.4,
+   "forecast": {
+    "d1_5": 5.6,
+    "d6_7": 4.9,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.4000&lon=-111.4000"
+   },
+   "inputs": {
+    "depth": 18,
+    "gain": 4.2,
+    "pct": 74
+   },
+   "score": 43,
+   "verdict": "wait"
+  },
+  {
+   "id": "lolo-pass",
+   "name": "Lolo Pass",
+   "state": "ID",
+   "sub": "Idaho–Montana line on Highway 12",
+   "stations": [
+    {
+     "id": "588:ID:SNTL",
+     "w": 1,
+     "name": "Test 588",
+     "elev": 9062,
+     "lat": 46.6345,
+     "lon": -114.5807,
+     "depth": [
+      19,
+      19,
+      18,
+      17,
+      17,
+      17,
+      17,
+      16,
+      16,
+      16,
+      15,
+      17,
+      18,
+      18
+     ],
+     "pct": 98
+    }
+   ],
+   "av": "wcmac",
+   "lat": 46.6345,
+   "lon": -114.5807,
+   "forecast": {
+    "d1_5": 10.2,
+    "d6_7": 1.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=46.6345&lon=-114.5807"
+   },
+   "inputs": {
+    "depth": 18,
+    "gain": 1,
+    "pct": 98
+   },
+   "score": 47,
+   "verdict": "wait"
+  },
+  {
+   "id": "lookout-pass",
+   "name": "Lookout Pass",
+   "state": "ID",
+   "sub": "I-90 near Mullan and Wallace",
+   "stations": [
+    {
+     "id": "594:ID:SNTL",
+     "w": 1,
+     "name": "Test 594",
+     "elev": 8054,
+     "lat": 47.4579,
+     "lon": -115.7058,
+     "depth": [
+      33,
+      33,
+      33,
+      32,
+      32,
+      31,
+      30,
+      29,
+      29,
+      29,
+      29,
+      29,
+      28,
+      30
+     ],
+     "pct": 55
+    }
+   ],
+   "av": "ipac",
+   "lat": 47.4579,
+   "lon": -115.7058,
+   "forecast": null,
+   "inputs": {
+    "depth": 30,
+    "gain": 0,
+    "pct": 55
+   },
+   "score": 48,
+   "verdict": "wait"
+  },
+  {
+   "id": "stanley",
+   "name": "Stanley",
+   "state": "ID",
+   "sub": "Banner Summit and the Sawtooths",
+   "stations": [
+    {
+     "id": "312:ID:SNTL",
+     "w": 1,
+     "name": "Test 312",
+     "elev": 8417,
+     "lat": 44.3034,
+     "lon": -115.2345,
+     "depth": [
+      3,
+      3,
+      5,
+      11,
+      12,
+      12,
+      12,
+      19,
+      19,
+      19,
+      25,
+      25,
+      25,
+      25
+     ],
+     "pct": 95
+    }
+   ],
+   "av": "sac",
+   "lat": 44.3034,
+   "lon": -115.2345,
+   "forecast": {
+    "d1_5": 6.3,
+    "d6_7": 4.4,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.3034&lon=-115.2345"
+   },
+   "inputs": {
+    "depth": 25,
+    "gain": 13,
+    "pct": 95
+   },
+   "score": 61,
+   "verdict": "trail"
+  },
+  {
+   "id": "mccall",
+   "name": "McCall",
+   "state": "ID",
+   "sub": "Brundage and the West Mountains",
+   "stations": [
+    {
+     "id": "370:ID:SNTL",
+     "w": 1,
+     "name": "Test 370",
+     "elev": 9095,
+     "lat": 45.0432,
+     "lon": -116.1325,
+     "depth": [
+      43,
+      43,
+      47,
+      47,
+      47,
+      47,
+      46,
+      46,
+      45,
+      45,
+      49,
+      56,
+      57,
+      57
+     ],
+     "pct": 70
+    }
+   ],
+   "av": "pac",
+   "lat": 45.0432,
+   "lon": -116.1325,
+   "forecast": {
+    "d1_5": 6.5,
+    "d6_7": 3.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=45.0432&lon=-116.1325"
+   },
+   "inputs": {
+    "depth": 57,
+    "gain": 11,
+    "pct": 70
+   },
+   "score": 72,
+   "verdict": "go"
+  },
+  {
+   "id": "franklin-basin",
+   "name": "Franklin Basin",
+   "state": "ID",
+   "sub": "Bear Lake and the Idaho–Utah line",
+   "stations": [
+    {
+     "id": "484:ID:SNTL",
+     "w": 1,
+     "name": "Test 484",
+     "elev": 9332,
+     "lat": 42.05,
+     "lon": -111.6,
+     "depth": [
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      27,
+      26
+     ],
+     "pct": 69
+    }
+   ],
+   "av": "uac",
+   "lat": 42.05,
+   "lon": -111.6,
+   "forecast": {
+    "d1_5": 9,
+    "d6_7": 2.6,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=42.0500&lon=-111.6000"
+   },
+   "inputs": {
+    "depth": 26,
+    "gain": 0,
+    "pct": 69
+   },
+   "score": 47,
+   "verdict": "wait"
+  },
+  {
+   "id": "logan-canyon",
+   "name": "Logan Canyon",
+   "state": "UT",
+   "sub": "Tony Grove and Beaver Creek",
+   "stations": [
+    {
+     "id": "823:UT:SNTL",
+     "w": 1,
+     "name": "Test 823",
+     "elev": 9372,
+     "lat": 41.8983,
+     "lon": -111.6296,
+     "depth": [
+      41,
+      41,
+      41,
+      41,
+      41,
+      41,
+      41,
+      41,
+      44,
+      44,
+      46,
+      53,
+      52,
+      54
+     ],
+     "pct": 64
+    }
+   ],
+   "av": "uac",
+   "lat": 41.8983,
+   "lon": -111.6296,
+   "forecast": {
+    "d1_5": 2.4,
+    "d6_7": 3.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
+   },
+   "inputs": {
+    "depth": 54,
+    "gain": 13,
+    "pct": 64
+   },
+   "score": 69,
+   "verdict": "trail"
+  },
+  {
+   "id": "monte-cristo",
+   "name": "Monte Cristo",
+   "state": "UT",
+   "sub": "Highway 39 east of Ogden",
+   "stations": [
+    {
+     "id": "634:UT:SNTL",
+     "w": 1,
+     "name": "Test 634",
+     "elev": 8528,
+     "lat": 41.4655,
+     "lon": -111.4969,
+     "depth": [
+      20,
+      26,
+      25,
+      25,
+      25,
+      31,
+      31,
+      31,
+      31,
+      31,
+      29,
+      29,
+      31,
+      31
+     ],
+     "pct": 96
+    }
+   ],
+   "av": "uac",
+   "lat": 41.4655,
+   "lon": -111.4969,
+   "forecast": {
+    "d1_5": 8.1,
+    "d6_7": 2.4,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=41.4655&lon=-111.4969"
+   },
+   "inputs": {
+    "depth": 31,
+    "gain": 0,
+    "pct": 96
+   },
+   "score": 55,
+   "verdict": "trail"
+  },
+  {
+   "id": "uintas",
+   "name": "Uintas",
+   "state": "UT",
+   "sub": "Mirror Lake Highway above Kamas",
+   "stations": [
+    {
+     "id": "828:UT:SNTL",
+     "w": 1,
+     "name": "Test 828",
+     "elev": 8329,
+     "lat": 40.678,
+     "lon": -110.9487,
+     "depth": [
+      38,
+      38,
+      45,
+      50,
+      50,
+      55,
+      54,
+      54,
+      60,
+      60,
+      61,
+      60,
+      60,
+      60
+     ],
+     "pct": 101
+    }
+   ],
+   "av": "uac",
+   "lat": 40.678,
+   "lon": -110.9487,
+   "forecast": {
+    "d1_5": 10.7,
+    "d6_7": 0.8,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
+   },
+   "inputs": {
+    "depth": 60,
+    "gain": 6,
+    "pct": 101
+   },
+   "score": 77,
+   "verdict": "go"
+  },
+  {
+   "id": "strawberry",
+   "name": "Strawberry",
+   "state": "UT",
+   "sub": "Strawberry Reservoir and Daniels Summit",
+   "stations": [
+    {
+     "id": "795:UT:SNTL",
+     "w": 1,
+     "name": "Test 795",
+     "elev": 8784,
+     "lat": 40.1648,
+     "lon": -111.2067,
+     "depth": [
+      14,
+      13,
+      12,
+      12,
+      12,
+      18,
+      18,
+      17,
+      16,
+      16,
+      20,
+      19,
+      19,
+      19
+     ],
+     "pct": 104
+    }
+   ],
+   "av": "uac",
+   "lat": 40.1648,
+   "lon": -111.2067,
+   "forecast": {
+    "d1_5": 5.7,
+    "d6_7": 12.3,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.1648&lon=-111.2067"
+   },
+   "inputs": {
+    "depth": 19,
+    "gain": 1,
+    "pct": 104
+   },
+   "score": 52,
+   "verdict": "wait"
+  }
+ ]
+}

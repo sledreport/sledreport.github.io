@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sled Report</title>
+<meta name="claude:search" content="A snowmobile go/no-go board for about thirty western riding areas, ranked by a 0 to 100 score built from SNOTEL snowpack and the National Weather Service snow forecast. Filter by state, favorites and drive time from your town, and tap an area for stations, trend lines and avalanche links. Looks like a clean ski-report list with colored score badges.">
+<meta name="description" content="Where's the snow worth the drive? Snowmobile conditions for 30 western riding areas, scored from SNOTEL snowpack and National Weather Service forecasts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M2 28 L12 8 L18 18 L22 12 L30 28Z%22 fill=%22%232f7fd1%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fb,#0a1524);--card:light-dark(#ffffff,#12233a);--ink:light-dark(#0f1b2d,#eef4fb);--mut:light-dark(#56657c,#9fb0c6);--line:light-dark(#dde5ef,#22364f);--band:light-dark(#2f7fd1,#13365e);--ice:light-dark(#1f6fc4,#5ea6ee);--go:light-dark(#18794a,#43c27f);--trail:light-dark(#a85a06,#f0a64a);--wait:light-dark(#c42f26,#ff7a70);--fc:light-dark(#6d45cc,#a98bf0);--chip:light-dark(#e8eef6,#1b3150)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
+a{color:var(--ice)}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
+.w{max-width:1000px;margin:0 auto;padding:0 16px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#fff;padding:28px 0 64px;position:relative;overflow:hidden}
+.top svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:70px;opacity:.16}
+.brand{font:700 15px Outfit,sans-serif;opacity:.9;letter-spacing:.01em}
+.top h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-top:10px;max-width:26ch}
+.meta{margin-top:10px;font-size:14px;color:#d6e6f8}
+.sample{display:inline-block;margin-top:10px;font-size:13px;background:#ffffff26;border-radius:6px;padding:3px 8px}
+</style>
+<header class="top">
+<svg viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L110 30 L200 55 L330 6 L460 50 L550 22 L680 62 L810 14 L920 48 L1040 20 L1200 56 L1200 70Z" fill="#fff"/></svg>
+<div class="w" style="position:relative">
+<div class="brand">Sled Report</div>
+<h1 id="headline">Loading the latest snow…</h1>
+<div class="meta" id="meta"></div>
+<div class="sample" id="sample" hidden>Sample numbers for preview — live data starts once the site is online.</div>
+</div>
+</header>
+
+<style>
+.panel{background:var(--card);border-radius:16px;margin-top:-44px;position:relative;padding:16px;overflow:hidden;box-shadow:0 6px 24px light-dark(#0f1b2d14,#00000040);display:grid;gap:14px}
+.prow{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center}
+.plabel{font-size:13px;font-weight:600;color:var(--mut);width:100%}
+.from{display:flex;gap:8px;flex:1 1 280px}
+@media(max-width:600px){.panel{gap:12px;padding:14px}.prow:first-child>.plabel{display:none}}
+.from input{flex:1;min-height:44px;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.btn{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--chip);font-weight:600;cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--ice);border-color:var(--ice);color:#fff}
+.status{font-size:14px;color:var(--mut)}
+.range{display:flex;align-items:center;gap:12px;flex:1 1 260px}
+.range input{flex:1;accent-color:var(--ice);min-height:44px}
+.range output{font:600 16px Outfit,sans-serif;min-width:5.5em;text-align:end}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.scroll{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:2px 16px}.scroll::-webkit-scrollbar{display:none}.scroll .chip{flex:none}
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:transparent;font-weight:600;font-size:15px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sortsel{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:16px}
+</style>
+<div class="w">
+<section class="panel" aria-label="Filters">
+ <div class="prow">
+  <span class="plabel">Starting from</span>
+  <form class="from" id="fromForm">
+   <label class="sr" for="town">Town or ZIP</label>
+   <input id="town" list="towns" autocomplete="off" placeholder="Town, state or ZIP">
+   <button class="btn" type="submit">Set</button>
+  </form>
+  <button class="btn" id="geo" type="button">My location</button>
+  <span class="status" id="fromStatus"></span>
+ </div>
+ <div class="prow" id="driveRow" hidden>
+  <label class="plabel" style="width:auto" for="drive">Max drive</label>
+  <div class="range"><input id="drive" type="range" min="2" max="20" step="1" value="12"><output id="driveOut" for="drive">12 hr</output></div>
+ </div>
+ <div class="chips scroll" id="states" role="group" aria-label="States"></div>
+ <div class="prow">
+  <div class="chips"><button class="chip" id="favOnly" type="button" aria-pressed="false">★ Favorites only</button></div>
+  <label class="sr" for="sort">Sort by</label>
+  <select class="sortsel" id="sort"><option value="score">Best score</option><option value="drive">Shortest drive</option><option value="fc">Most snow coming</option><option value="depth">Deepest base</option></select>
+ </div>
+</section>
+</div>
+<datalist id="towns"></datalist>
+
+<style>
+.results{padding:22px 0 10px}
+.count{font-size:14px;color:var(--mut);margin:0 0 10px}
+.list{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.area{background:var(--card);border-radius:14px;border:1px solid var(--line)}
+.head{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 12px 12px 14px;cursor:pointer;width:100%;background:none;border:0;text-align:start}
+.badge{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;color:#fff;font:800 24px/1 Outfit,sans-serif}
+.badge.go{background:var(--go)}.badge.trail{background:var(--trail)}.badge.wait{background:var(--wait)}
+.v-go{color:var(--go)}.v-trail{color:var(--trail)}.v-wait{color:var(--wait)}
+.nm{font:700 19px/1.15 Outfit,sans-serif}
+.sub{font-size:14px;color:var(--mut)}
+.stats{display:flex;flex-wrap:wrap;gap:2px 14px;font-size:14px;margin-top:4px}
+.stats b{font-weight:600}
+.star{width:44px;height:44px;border-radius:12px;border:0;background:transparent;font-size:24px;line-height:1;cursor:pointer;color:var(--mut)}
+.star[aria-pressed=true]{color:#e0a400}
+.more{display:none;padding:0 14px 16px;border-top:1px solid var(--line)}
+.area.open .more{display:block}
+.quip{margin:14px 0 12px;font-size:15px}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.key{font-size:13px;color:var(--mut);margin-top:6px}
+.key span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;background:var(--c)}
+.key span{margin-right:10px;white-space:nowrap}
+.sts{display:grid;gap:10px;margin-top:14px}
+.st{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:12px;align-items:center;font-size:14px}
+.st svg{width:120px;height:36px}
+.links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:15px}
+.links a{min-height:32px;display:inline-flex;align-items:center}
+.empty{background:var(--card);border-radius:14px;padding:24px;text-align:center;color:var(--mut)}
+@media(max-width:520px){.head{grid-template-columns:48px minmax(0,1fr) auto;gap:10px}.badge{width:48px;height:48px;font-size:21px;border-radius:12px}.nm{font-size:17px}}
+</style>
+<main class="results w">
+<p class="count" id="count"></p>
+<ol class="list" id="list"></ol>
+</main>
+
+<style>
+.tip{background:var(--band);color:#fff;margin-top:24px;padding:22px 0}
+.tip .w{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
+.tip p{margin:0;max-width:56ch}
+.tip a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:#fff;color:#0f1b2d;font-weight:600;text-decoration:none}
+.how{padding:26px 0 48px}
+.how h2{font-size:24px;margin-bottom:10px}
+.how ul{padding-left:20px;max-width:72ch}
+.how li{margin:6px 0}
+.fine{font-size:14px;color:var(--mut);max-width:72ch}
+</style>
+<section class="tip" id="tip" hidden><div class="w"><p><b>Free to use.</b> If this saved you a wasted drive, toss a couple bucks toward the gas.</p><a id="tipLink" href="#">Buy me a gas can</a></div></section>
+<footer class="how w">
+<h2>How the score works</h2>
+<ul>
+<li><b>Base depth (40 pts):</b> full marks at 48″ on the ground. Under about 18″ expect rocks and thin grooming; 30″+ rides well on trail; 48″+ opens up off-trail.</li>
+<li><b>Snowpack vs. normal (20 pts):</b> snow water content compared with the 1991–2020 median for the date.</li>
+<li><b>Last 7 days (15 pts):</b> full marks at 18″ of depth gained. New snow settles, so this undercounts real snowfall.</li>
+<li><b>Next 7 days (25 pts):</b> National Weather Service snowfall forecast; full marks at 24″. Days 6–7 count at 75%.</li>
+<li><b>Verdict:</b> 70+ Go · 55–69 Trail riding · under 55 Wait. If a piece is missing, the score is scaled from the parts that are there.</li>
+<li><b>Drive times</b> are rough estimates from straight-line distance, not a route. Mountain roads and weather can add a lot.</li>
+</ul>
+<p class="fine">This is a snow check, not a safety call. Storms bring wind and avalanche danger — read the avalanche forecast before going off-trail. Snowpack: USDA NRCS SNOTEL. Forecast: NOAA National Weather Service. Town search: © OpenStreetMap contributors.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
