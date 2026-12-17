@@ -1,13 +1,10 @@
 {
- "updated": "2026-12-17T22:14:06.546Z",
- "sample": true,
+ "updated": "2026-12-17T23:24:46.487Z",
  "sources": {
   "snowpack": "USDA NRCS SNOTEL",
   "forecast": "National Weather Service"
  },
- "problems": [
-  "lookout-pass forecast: ENOENT: no such file or directory, open '/home/claude/sledcheck-site/test/fixtures/https_api_weather_gov_gridpoints_TST_lookout_pass'"
- ],
+ "problems": [],
  "areas": [
   {
    "id": "rabbit-ears",
@@ -18,68 +15,68 @@
     {
      "id": "709:CO:SNTL",
      "w": 0.5,
-     "name": "Test 709",
-     "elev": 8659,
-     "lat": 40.37,
-     "lon": -106.68,
+     "name": "Rabbit Ears",
+     "elev": 9390,
+     "lat": 40.36735,
+     "lon": -106.74118,
      "depth": [
-      3,
-      3,
-      2,
       7,
-      11,
-      11,
-      11,
-      11,
+      7,
+      8,
+      8,
+      8,
+      8,
       13,
-      13,
+      12,
+      18,
+      23,
       20,
-      20,
-      19,
-      19
+      23,
+      24,
+      22
      ],
-     "pct": 80
+     "pct": 58
     },
     {
      "id": "825:CO:SNTL",
      "w": 0.5,
-     "name": "Test 825",
-     "elev": 8701,
-     "lat": 40.37,
-     "lon": -106.68,
+     "name": "Tower",
+     "elev": 10610,
+     "lat": 40.5374,
+     "lon": -106.67655,
      "depth": [
-      4,
-      4,
-      3,
-      2,
-      1,
-      1,
-      2,
-      2,
-      5,
-      5,
-      11,
-      10,
-      10,
-      17
+      22,
+      22,
+      23,
+      23,
+      23,
+      23,
+      30,
+      27,
+      33,
+      40,
+      36,
+      39,
+      44,
+      42
      ],
-     "pct": 89
+     "pct": 67
     }
    ],
    "av": "caic",
-   "lat": 40.37,
-   "lon": -106.68,
+   "lat": 40.5374,
+   "lon": -106.67655,
    "forecast": {
-    "d1_5": 6.1,
-    "d6_7": 2.7,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=40.3700&lon=-106.6800"
+    "d1_5": 4.7,
+    "d6_7": 0.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.5374&lon=-106.6766"
    },
    "inputs": {
-    "depth": 18,
-    "gain": 11.5,
-    "pct": 85
+    "depth": 32,
+    "gain": 10.5,
+    "pct": 63
    },
-   "score": 50,
+   "score": 53,
    "verdict": "wait"
   },
   {
@@ -91,44 +88,44 @@
     {
      "id": "551:CO:SNTL",
      "w": 1,
-     "name": "Test 551",
-     "elev": 9123,
-     "lat": 40.533,
-     "lon": -105.887,
+     "name": "Joe Wright",
+     "elev": 10140,
+     "lat": 40.53285,
+     "lon": -105.88747,
      "depth": [
+      10,
+      10,
+      14,
+      13,
+      13,
+      12,
+      12,
+      11,
       17,
-      17,
-      17,
-      22,
-      22,
-      28,
-      29,
-      34,
-      39,
-      39,
-      41,
-      41,
-      42,
-      42
+      16,
+      16,
+      16,
+      21,
+      20
      ],
-     "pct": 76
+     "pct": 77
     }
    ],
    "av": "caic",
-   "lat": 40.533,
-   "lon": -105.887,
+   "lat": 40.53285,
+   "lon": -105.88747,
    "forecast": {
-    "d1_5": 1.5,
-    "d6_7": 0,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=40.5330&lon=-105.8870"
+    "d1_5": 3.8,
+    "d6_7": 0.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.5329&lon=-105.8875"
    },
    "inputs": {
-    "depth": 42,
-    "gain": 13,
-    "pct": 76
+    "depth": 20,
+    "gain": 8,
+    "pct": 77
    },
-   "score": 63,
-   "verdict": "trail"
+   "score": 43,
+   "verdict": "wait"
   },
   {
    "id": "grand-lake",
@@ -139,68 +136,68 @@
     {
      "id": "869:CO:SNTL",
      "w": 0.5,
-     "name": "Test 869",
-     "elev": 9574,
-     "lat": 40.3,
-     "lon": -106.05,
+     "name": "Willow Creek Pass",
+     "elev": 9520,
+     "lat": 40.34734,
+     "lon": -106.0952,
      "depth": [
+      8,
+      8,
+      9,
+      10,
+      10,
+      9,
+      10,
+      10,
+      12,
+      12,
+      12,
+      13,
+      14,
+      13
+     ],
+     "pct": 60
+    },
+    {
+     "id": "793:CO:SNTL",
+     "w": 0.5,
+     "name": "Stillwater Creek",
+     "elev": 8760,
+     "lat": 40.22532,
+     "lon": -105.9198,
+     "depth": [
+      2,
+      2,
+      4,
+      4,
+      3,
       3,
       5,
       5,
       5,
       5,
-      5,
-      7,
       6,
-      14,
-      14,
-      16,
-      16,
-      16,
-      15
+      9,
+      11,
+      10
      ],
-     "pct": 86
-    },
-    {
-     "id": "793:CO:SNTL",
-     "w": 0.5,
-     "name": "Test 793",
-     "elev": 9584,
-     "lat": 40.3,
-     "lon": -106.05,
-     "depth": [
-      1,
-      1,
-      1,
-      1,
-      9,
-      9,
-      9,
-      9,
-      14,
-      14,
-      14,
-      15,
-      15,
-      18
-     ],
-     "pct": 65
+     "pct": null
     }
    ],
    "av": "caic",
-   "lat": 40.3,
-   "lon": -106.05,
+   "lat": 40.34734,
+   "lon": -106.0952,
    "forecast": {
-    "d1_5": 12.8,
-    "d6_7": 1.7,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=40.3000&lon=-106.0500"
+    "d1_5": 2.5,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.3473&lon=-106.0952"
    },
    "inputs": {
-    "depth": 16.5,
-    "gain": 8.5,
-    "pct": 76
+    "depth": 11.5,
+    "gain": 4,
+    "pct": 60
    },
-   "score": 51,
+   "score": 28,
    "verdict": "wait"
   },
   {
@@ -212,68 +209,68 @@
     {
      "id": "842:CO:SNTL",
      "w": 0.5,
-     "name": "Test 842",
-     "elev": 8934,
-     "lat": 39.55,
-     "lon": -106.2,
+     "name": "Vail Mountain",
+     "elev": 10290,
+     "lat": 39.61765,
+     "lon": -106.38019,
      "depth": [
-      23,
-      23,
-      28,
-      28,
-      28,
-      27,
-      27,
-      27,
-      29,
-      29,
-      30,
-      35,
-      34,
-      33
+      10,
+      9,
+      11,
+      11,
+      10,
+      10,
+      13,
+      12,
+      15,
+      14,
+      14,
+      14,
+      17,
+      16
      ],
-     "pct": 84
+     "pct": 55
     },
     {
      "id": "415:CO:SNTL",
      "w": 0.5,
-     "name": "Test 415",
-     "elev": 9248,
-     "lat": 39.55,
-     "lon": -106.2,
+     "name": "Copper Mountain",
+     "elev": 10500,
+     "lat": 39.48917,
+     "lon": -106.17154,
      "depth": [
-      16,
-      16,
-      15,
-      15,
-      14,
-      14,
-      14,
-      14,
-      14,
-      14,
+      10,
+      9,
+      11,
+      10,
+      10,
+      10,
+      13,
+      11,
       14,
       13,
-      15,
-      14
+      13,
+      13,
+      16,
+      15
      ],
-     "pct": 77
+     "pct": 54
     }
    ],
    "av": "caic",
-   "lat": 39.55,
-   "lon": -106.2,
+   "lat": 39.48917,
+   "lon": -106.17154,
    "forecast": {
-    "d1_5": 8.1,
-    "d6_7": 4.9,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=39.5500&lon=-106.2000"
+    "d1_5": 3.6,
+    "d6_7": 0.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=39.4892&lon=-106.1715"
    },
    "inputs": {
-    "depth": 23.5,
-    "gain": 3,
-    "pct": 81
+    "depth": 15.5,
+    "gain": 2.5,
+    "pct": 55
    },
-   "score": 51,
+   "score": 30,
    "verdict": "wait"
   },
   {
@@ -285,69 +282,69 @@
     {
      "id": "622:CO:SNTL",
      "w": 0.5,
-     "name": "Test 622",
-     "elev": 9499,
-     "lat": 39.05,
-     "lon": -108.05,
+     "name": "Mesa Lakes",
+     "elev": 10160,
+     "lat": 39.05738,
+     "lon": -108.05756,
      "depth": [
-      34,
-      36,
-      35,
-      34,
-      34,
-      34,
-      34,
-      34,
-      33,
-      33,
-      40,
-      40,
-      44,
-      43
+      18,
+      20,
+      20,
+      19,
+      18,
+      18,
+      18,
+      18,
+      24,
+      23,
+      22,
+      22,
+      23,
+      22
      ],
-     "pct": 91
+     "pct": 88
     },
     {
      "id": "682:CO:SNTL",
      "w": 0.5,
-     "name": "Test 682",
-     "elev": 8808,
-     "lat": 39.05,
-     "lon": -108.05,
+     "name": "Park Reservoir",
+     "elev": 9990,
+     "lat": 39.04433,
+     "lon": -107.87951,
      "depth": [
-      34,
-      34,
-      34,
-      42,
-      42,
-      42,
-      42,
-      41,
-      41,
-      41,
-      41,
-      41,
-      41,
-      40
+      21,
+      26,
+      26,
+      25,
+      24,
+      23,
+      23,
+      23,
+      23,
+      24,
+      24,
+      24,
+      27,
+      26
      ],
-     "pct": 88
+     "pct": 77
     }
    ],
    "av": "caic",
-   "lat": 39.05,
-   "lon": -108.05,
+   "lat": 39.05738,
+   "lon": -108.05756,
    "forecast": {
-    "d1_5": 8.9,
-    "d6_7": 3.5,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=39.0500&lon=-108.0500"
+    "d1_5": 4.7,
+    "d6_7": 0.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=39.0574&lon=-108.0576"
    },
    "inputs": {
-    "depth": 41.5,
-    "gain": 4.5,
-    "pct": 90
+    "depth": 24,
+    "gain": 3.5,
+    "pct": 83
    },
-   "score": 68,
-   "verdict": "trail"
+   "score": 45,
+   "verdict": "wait"
   },
   {
    "id": "crested-butte",
@@ -358,43 +355,43 @@
     {
      "id": "737:CO:SNTL",
      "w": 1,
-     "name": "Test 737",
-     "elev": 8298,
-     "lat": 39,
-     "lon": -107.05,
+     "name": "Schofield Pass",
+     "elev": 10640,
+     "lat": 39.01467,
+     "lon": -107.04933,
      "depth": [
-      43,
-      43,
-      43,
-      43,
-      43,
-      43,
-      47,
-      47,
-      47,
-      47,
-      47,
-      47,
-      47,
-      47
+      33,
+      34,
+      34,
+      33,
+      32,
+      32,
+      33,
+      33,
+      39,
+      38,
+      36,
+      36,
+      39,
+      37
      ],
      "pct": 87
     }
    ],
    "av": "caic",
-   "lat": 39,
-   "lon": -107.05,
+   "lat": 39.01467,
+   "lon": -107.04933,
    "forecast": {
-    "d1_5": 6.7,
-    "d6_7": 7.2,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=39.0000&lon=-107.0500"
+    "d1_5": 15,
+    "d6_7": 1.5,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=39.0147&lon=-107.0493"
    },
    "inputs": {
-    "depth": 47,
-    "gain": 0,
+    "depth": 37,
+    "gain": 4,
     "pct": 87
    },
-   "score": 69,
+   "score": 68,
    "verdict": "trail"
   },
   {
@@ -406,43 +403,43 @@
     {
      "id": "701:CO:SNTL",
      "w": 1,
-     "name": "Test 701",
-     "elev": 8537,
-     "lat": 38.4888,
-     "lon": -106.3397,
+     "name": "Porphyry Creek",
+     "elev": 10790,
+     "lat": 38.48864,
+     "lon": -106.33967,
      "depth": [
       21,
       21,
-      21,
+      22,
+      24,
+      24,
       23,
       23,
-      27,
+      23,
+      22,
+      23,
+      22,
+      23,
       26,
-      25,
-      24,
-      24,
-      24,
-      24,
-      24,
-      23
+      25
      ],
-     "pct": 99
+     "pct": 108
     }
    ],
    "av": "caic",
-   "lat": 38.4888,
-   "lon": -106.3397,
+   "lat": 38.48864,
+   "lon": -106.33967,
    "forecast": {
-    "d1_5": 11.1,
-    "d6_7": 2.1,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=38.4888&lon=-106.3397"
+    "d1_5": 4.3,
+    "d6_7": 0.6,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=38.4886&lon=-106.3397"
    },
    "inputs": {
-    "depth": 23,
-    "gain": 0,
-    "pct": 99
+    "depth": 25,
+    "gain": 2,
+    "pct": 108
    },
-   "score": 52,
+   "score": 47,
    "verdict": "wait"
   },
   {
@@ -454,44 +451,44 @@
     {
      "id": "713:CO:SNTL",
      "w": 1,
-     "name": "Test 713",
-     "elev": 9441,
-     "lat": 37.8917,
-     "lon": -107.7139,
+     "name": "Red Mountain Pass",
+     "elev": 11060,
+     "lat": 37.89168,
+     "lon": -107.71389,
      "depth": [
-      26,
-      25,
-      25,
-      25,
-      25,
-      25,
-      25,
-      24,
-      24,
-      24,
-      31,
-      30,
-      30,
-      30
+      40,
+      44,
+      45,
+      43,
+      42,
+      41,
+      40,
+      39,
+      40,
+      40,
+      40,
+      40,
+      41,
+      41
      ],
-     "pct": 82
+     "pct": 148
     }
    ],
    "av": "caic",
-   "lat": 37.8917,
-   "lon": -107.7139,
+   "lat": 37.89168,
+   "lon": -107.71389,
    "forecast": {
-    "d1_5": 4.1,
-    "d6_7": 4.1,
+    "d1_5": 8.6,
+    "d6_7": 0.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.8917&lon=-107.7139"
    },
    "inputs": {
-    "depth": 30,
-    "gain": 5,
-    "pct": 82
+    "depth": 41,
+    "gain": 1,
+    "pct": 148
    },
-   "score": 53,
-   "verdict": "wait"
+   "score": 65,
+   "verdict": "trail"
   },
   {
    "id": "wolf-creek",
@@ -502,44 +499,44 @@
     {
      "id": "874:CO:SNTL",
      "w": 1,
-     "name": "Test 874",
-     "elev": 8998,
-     "lat": 37.479,
-     "lon": -106.8023,
+     "name": "Wolf Creek Summit",
+     "elev": 10930,
+     "lat": 37.47903,
+     "lon": -106.80234,
      "depth": [
-      21,
-      25,
-      24,
-      24,
-      24,
-      24,
-      24,
-      24,
-      24,
-      24,
-      28,
-      28,
-      28,
-      27
+      40,
+      43,
+      45,
+      45,
+      44,
+      43,
+      42,
+      42,
+      41,
+      41,
+      41,
+      41,
+      41,
+      41
      ],
-     "pct": 87
+     "pct": 107
     }
    ],
    "av": "caic",
-   "lat": 37.479,
-   "lon": -106.8023,
+   "lat": 37.47903,
+   "lon": -106.80234,
    "forecast": {
-    "d1_5": 10.6,
-    "d6_7": 1.2,
+    "d1_5": 9,
+    "d6_7": 0.7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.4790&lon=-106.8023"
    },
    "inputs": {
-    "depth": 27,
-    "gain": 3,
-    "pct": 87
+    "depth": 41,
+    "gain": 0,
+    "pct": 107
    },
-   "score": 54,
-   "verdict": "wait"
+   "score": 64,
+   "verdict": "trail"
   },
   {
    "id": "snowy-range",
@@ -550,68 +547,68 @@
     {
      "id": "367:WY:SNTL",
      "w": 0.5,
-     "name": "Test 367",
-     "elev": 9246,
-     "lat": 41.36,
-     "lon": -106.2,
+     "name": "Brooklyn Lake",
+     "elev": 10250,
+     "lat": 41.36038,
+     "lon": -106.23038,
      "depth": [
-      11,
-      10,
-      10,
-      13,
-      13,
-      12,
-      12,
-      12,
-      11,
-      11,
-      15,
-      17,
-      23,
-      23
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      22,
+      21,
+      24,
+      25,
+      24,
+      25,
+      29,
+      28
      ],
-     "pct": 101
+     "pct": 88
     },
     {
      "id": "668:WY:SNTL",
      "w": 0.5,
-     "name": "Test 668",
-     "elev": 8190,
-     "lat": 41.36,
-     "lon": -106.2,
+     "name": "North French Creek",
+     "elev": 10150,
+     "lat": 41.33087,
+     "lon": -106.37558,
      "depth": [
-      13,
-      13,
-      12,
-      14,
-      14,
-      14,
-      20,
-      20,
-      20,
-      20,
-      28,
-      36,
-      36,
-      35
+      17,
+      18,
+      19,
+      19,
+      19,
+      19,
+      22,
+      22,
+      33,
+      34,
+      33,
+      35,
+      40,
+      37
      ],
-     "pct": 58
+     "pct": 88
     }
    ],
    "av": null,
-   "lat": 41.36,
-   "lon": -106.2,
+   "lat": 41.36038,
+   "lon": -106.23038,
    "forecast": {
-    "d1_5": 10,
-    "d6_7": 2.9,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3600&lon=-106.2000"
+    "d1_5": 3.7,
+    "d6_7": 0.7,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=41.3604&lon=-106.2304"
    },
    "inputs": {
-    "depth": 29,
-    "gain": 13,
-    "pct": 80
+    "depth": 32.5,
+    "gain": 10.5,
+    "pct": 88
    },
-   "score": 64,
+   "score": 58,
    "verdict": "trail"
   },
   {
@@ -623,44 +620,44 @@
     {
      "id": "732:WY:SNTL",
      "w": 1,
-     "name": "Test 732",
-     "elev": 8163,
-     "lat": 41.1117,
-     "lon": -107.1706,
+     "name": "Sandstone RS",
+     "elev": 8150,
+     "lat": 41.11179,
+     "lon": -107.17043,
      "depth": [
-      22,
-      22,
-      22,
-      23,
-      30,
-      30,
-      29,
-      28,
-      27,
-      27,
-      39,
-      38,
-      38,
-      37
+      9,
+      11,
+      10,
+      9,
+      9,
+      10,
+      10,
+      10,
+      11,
+      14,
+      16,
+      18,
+      18,
+      20
      ],
-     "pct": 95
+     "pct": 83
     }
    ],
    "av": null,
-   "lat": 41.1117,
-   "lon": -107.1706,
+   "lat": 41.11179,
+   "lon": -107.17043,
    "forecast": {
-    "d1_5": 10.8,
-    "d6_7": 3.5,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=41.1117&lon=-107.1706"
+    "d1_5": 5.9,
+    "d6_7": 0.8,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=41.1118&lon=-107.1704"
    },
    "inputs": {
-    "depth": 37,
-    "gain": 8,
-    "pct": 95
+    "depth": 20,
+    "gain": 10,
+    "pct": 83
    },
-   "score": 70,
-   "verdict": "go"
+   "score": 48,
+   "verdict": "wait"
   },
   {
    "id": "togwotee",
@@ -671,43 +668,43 @@
     {
      "id": "822:WY:SNTL",
      "w": 1,
-     "name": "Test 822",
-     "elev": 9629,
-     "lat": 43.75,
-     "lon": -110.06,
+     "name": "Togwotee Pass",
+     "elev": 9590,
+     "lat": 43.74902,
+     "lon": -110.0578,
      "depth": [
+      23,
+      25,
+      25,
       24,
       24,
+      26,
+      28,
+      27,
+      28,
       29,
-      28,
-      28,
-      28,
-      33,
-      33,
+      30,
+      30,
       32,
-      32,
-      32,
-      38,
-      42,
-      42
+      31
      ],
-     "pct": 86
+     "pct": 76
     }
    ],
    "av": "btac",
-   "lat": 43.75,
-   "lon": -110.06,
+   "lat": 43.74902,
+   "lon": -110.0578,
    "forecast": {
-    "d1_5": 4.1,
-    "d6_7": 2.5,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=43.7500&lon=-110.0600"
+    "d1_5": 10.8,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=43.7490&lon=-110.0578"
    },
    "inputs": {
-    "depth": 42,
-    "gain": 9,
-    "pct": 86
+    "depth": 31,
+    "gain": 3,
+    "pct": 76
    },
-   "score": 66,
+   "score": 55,
    "verdict": "trail"
   },
   {
@@ -719,69 +716,69 @@
     {
      "id": "779:WY:SNTL",
      "w": 0.5,
-     "name": "Test 779",
-     "elev": 8683,
-     "lat": 42.9,
-     "lon": -110.75,
+     "name": "Spring Creek Divide",
+     "elev": 9020,
+     "lat": 42.52516,
+     "lon": -110.66148,
      "depth": [
-      42,
-      42,
-      42,
-      46,
-      51,
-      50,
-      50,
-      49,
-      49,
-      49,
-      53,
-      53,
-      53,
-      53
+      22,
+      26,
+      26,
+      25,
+      24,
+      23,
+      26,
+      26,
+      30,
+      30,
+      30,
+      32,
+      35,
+      33
      ],
-     "pct": 96
+     "pct": 88
     },
     {
      "id": "353:WY:SNTL",
      "w": 0.5,
-     "name": "Test 353",
-     "elev": 9302,
-     "lat": 42.9,
-     "lon": -110.75,
+     "name": "Blind Bull Sum",
+     "elev": 8880,
+     "lat": 42.96413,
+     "lon": -110.60992,
      "depth": [
-      34,
-      34,
-      33,
-      37,
-      37,
-      41,
-      41,
-      40,
-      40,
-      40,
-      44,
-      43,
-      42,
-      42
+      22,
+      23,
+      23,
+      23,
+      22,
+      23,
+      26,
+      25,
+      29,
+      29,
+      28,
+      28,
+      31,
+      30
      ],
-     "pct": 55
+     "pct": 77
     }
    ],
    "av": "btac",
-   "lat": 42.9,
-   "lon": -110.75,
+   "lat": 42.52516,
+   "lon": -110.66148,
    "forecast": {
-    "d1_5": 11.9,
-    "d6_7": 2.8,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=42.9000&lon=-110.7500"
+    "d1_5": 5.1,
+    "d6_7": 0.1,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=42.5252&lon=-110.6615"
    },
    "inputs": {
-    "depth": 47.5,
-    "gain": 2,
-    "pct": 76
+    "depth": 31.5,
+    "gain": 5.5,
+    "pct": 83
    },
-   "score": 71,
-   "verdict": "go"
+   "score": 53,
+   "verdict": "wait"
   },
   {
    "id": "lander",
@@ -792,44 +789,44 @@
     {
      "id": "826:WY:SNTL",
      "w": 1,
-     "name": "Test 826",
-     "elev": 9281,
-     "lat": 42.6953,
-     "lon": -108.8957,
+     "name": "Townsend Creek",
+     "elev": 8720,
+     "lat": 42.69525,
+     "lon": -108.89572,
      "depth": [
-      36,
-      36,
-      38,
-      37,
-      37,
-      37,
-      37,
-      39,
-      42,
-      42,
-      49,
-      52,
-      51,
-      58
+      5,
+      10,
+      23,
+      20,
+      17,
+      15,
+      14,
+      13,
+      12,
+      12,
+      11,
+      11,
+      12,
+      11
      ],
-     "pct": 82
+     "pct": 66
     }
    ],
    "av": null,
-   "lat": 42.6953,
-   "lon": -108.8957,
+   "lat": 42.69525,
+   "lon": -108.89572,
    "forecast": {
-    "d1_5": 4.7,
-    "d6_7": 0.3,
+    "d1_5": 0.8,
+    "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.6953&lon=-108.8957"
    },
    "inputs": {
-    "depth": 58,
-    "gain": 21,
-    "pct": 82
+    "depth": 11,
+    "gain": 0,
+    "pct": 66
    },
-   "score": 77,
-   "verdict": "go"
+   "score": 23,
+   "verdict": "wait"
   },
   {
    "id": "bighorns",
@@ -840,44 +837,44 @@
     {
      "id": "358:WY:SNTL",
      "w": 1,
-     "name": "Test 358",
-     "elev": 9433,
-     "lat": 44.8,
-     "lon": -107.6,
+     "name": "Bone Springs Div",
+     "elev": 9340,
+     "lat": 44.67881,
+     "lon": -107.5811,
      "depth": [
-      44,
-      43,
-      43,
-      45,
-      44,
-      43,
-      48,
-      49,
-      49,
-      49,
-      53,
-      52,
-      52,
-      51
+      10,
+      11,
+      12,
+      12,
+      12,
+      13,
+      14,
+      14,
+      15,
+      16,
+      16,
+      17,
+      19,
+      18
      ],
-     "pct": 87
+     "pct": 53
     }
    ],
    "av": null,
-   "lat": 44.8,
-   "lon": -107.6,
+   "lat": 44.67881,
+   "lon": -107.5811,
    "forecast": {
-    "d1_5": 14.6,
-    "d6_7": 0.4,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=44.8000&lon=-107.6000"
+    "d1_5": 1.9,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.6788&lon=-107.5811"
    },
    "inputs": {
-    "depth": 51,
-    "gain": 3,
-    "pct": 87
+    "depth": 18,
+    "gain": 4,
+    "pct": 53
    },
-   "score": 75,
-   "verdict": "go"
+   "score": 31,
+   "verdict": "wait"
   },
   {
    "id": "black-hills",
@@ -888,69 +885,69 @@
     {
      "id": "354:SD:SNTL",
      "w": 0.5,
-     "name": "Test 354",
-     "elev": 9032,
-     "lat": 44.2,
-     "lon": -103.8,
+     "name": "Blind Park",
+     "elev": 6900,
+     "lat": 44.10772,
+     "lon": -103.97688,
      "depth": [
-      33,
-      33,
-      32,
-      32,
-      32,
-      38,
-      37,
-      36,
-      35,
-      35,
-      34,
-      34,
-      35,
-      35
+      3,
+      3,
+      7,
+      6,
+      6,
+      6,
+      9,
+      8,
+      8,
+      8,
+      8,
+      8,
+      9,
+      10
      ],
-     "pct": 83
+     "pct": 71
     },
     {
      "id": "920:SD:SNTL",
      "w": 0.5,
-     "name": "Test 920",
-     "elev": 8426,
-     "lat": 44.2,
-     "lon": -103.8,
+     "name": "North Rapid Creek",
+     "elev": 6150,
+     "lat": 44.20617,
+     "lon": -103.78758,
      "depth": [
-      30,
-      36,
-      36,
-      41,
-      41,
-      47,
-      49,
-      49,
-      49,
-      49,
-      48,
-      54,
-      54,
-      53
+      2,
+      2,
+      4,
+      4,
+      3,
+      3,
+      7,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      9
      ],
-     "pct": 72
+     "pct": 58
     }
    ],
    "av": null,
-   "lat": 44.2,
-   "lon": -103.8,
+   "lat": 44.10772,
+   "lon": -103.97688,
    "forecast": {
-    "d1_5": 7.7,
-    "d6_7": 0.4,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=44.2000&lon=-103.8000"
+    "d1_5": 0.3,
+    "d6_7": 0.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.1077&lon=-103.9769"
    },
    "inputs": {
-    "depth": 44,
-    "gain": 2,
-    "pct": 78
+    "depth": 9.5,
+    "gain": 1.5,
+    "pct": 65
    },
-   "score": 62,
-   "verdict": "trail"
+   "score": 23,
+   "verdict": "wait"
   },
   {
    "id": "cooke-city",
@@ -961,69 +958,69 @@
     {
      "id": "480:MT:SNTL",
      "w": 0.8,
-     "name": "Test 480",
-     "elev": 9222,
-     "lat": 45,
-     "lon": -109.9,
+     "name": "Fisher Creek",
+     "elev": 9110,
+     "lat": 45.06235,
+     "lon": -109.94488,
      "depth": [
-      12,
-      12,
-      12,
-      11,
-      10,
-      16,
-      16,
-      16,
-      17,
-      17,
-      17,
-      17,
-      17,
-      17
+      20,
+      20,
+      20,
+      20,
+      20,
+      26,
+      25,
+      25,
+      27,
+      26,
+      29,
+      28,
+      31,
+      29
      ],
-     "pct": 104
+     "pct": 55
     },
     {
      "id": "670:MT:SNTL",
      "w": 0.2,
-     "name": "Test 670",
-     "elev": 9243,
-     "lat": 45,
-     "lon": -109.9,
+     "name": "Northeast Entrance",
+     "elev": 7420,
+     "lat": 45.00568,
+     "lon": -110.01411,
      "depth": [
-      19,
-      23,
-      27,
-      27,
-      27,
-      27,
-      27,
-      26,
-      26,
-      26,
-      25,
-      25,
-      25,
-      26
+      8,
+      8,
+      7,
+      7,
+      7,
+      8,
+      10,
+      10,
+      10,
+      10,
+      13,
+      12,
+      12,
+      12
      ],
-     "pct": 93
+     "pct": 71
     }
    ],
    "av": "gnfac",
-   "lat": 45,
-   "lon": -109.9,
+   "lat": 45.06235,
+   "lon": -109.94488,
    "forecast": {
-    "d1_5": 5.4,
-    "d6_7": 4.4,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=45.0000&lon=-109.9000"
+    "d1_5": 20.5,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=45.0624&lon=-109.9449"
    },
    "inputs": {
-    "depth": 18.8,
-    "gain": 0.8,
-    "pct": 102
+    "depth": 25.6,
+    "gain": 3.6,
+    "pct": 58
    },
-   "score": 45,
-   "verdict": "wait"
+   "score": 57,
+   "verdict": "trail"
   },
   {
    "id": "west-yellowstone",
@@ -1034,68 +1031,68 @@
     {
      "id": "609:MT:SNTL",
      "w": 0.7,
-     "name": "Test 609",
-     "elev": 8782,
-     "lat": 44.6,
-     "lon": -111.1,
+     "name": "Madison Plateau",
+     "elev": 7710,
+     "lat": 44.58623,
+     "lon": -111.11627,
      "depth": [
-      22,
-      22,
-      22,
-      22,
-      22,
+      15,
+      17,
+      17,
+      16,
+      16,
+      16,
+      17,
+      16,
+      18,
+      18,
       21,
       21,
-      25,
-      24,
-      24,
       23,
-      23,
-      23,
-      23
+      22
      ],
-     "pct": 93
+     "pct": 63
     },
     {
      "id": "924:MT:SNTL",
      "w": 0.3,
-     "name": "Test 924",
-     "elev": 9692,
-     "lat": 44.6,
-     "lon": -111.1,
+     "name": "West Yellowstone",
+     "elev": 6680,
+     "lat": 44.65866,
+     "lon": -111.09199,
      "depth": [
-      16,
-      16,
-      19,
-      21,
-      21,
-      20,
-      19,
-      21,
-      21,
-      21,
-      30,
-      30,
-      29,
-      35
+      6,
+      7,
+      7,
+      7,
+      7,
+      8,
+      8,
+      8,
+      9,
+      9,
+      13,
+      12,
+      14,
+      13
      ],
-     "pct": 62
+     "pct": 82
     }
    ],
    "av": "gnfac",
-   "lat": 44.6,
-   "lon": -111.1,
+   "lat": 44.58623,
+   "lon": -111.11627,
    "forecast": {
-    "d1_5": 5,
-    "d6_7": 3.3,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=44.6000&lon=-111.1000"
+    "d1_5": 5.3,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.5862&lon=-111.1163"
    },
    "inputs": {
-    "depth": 26.6,
-    "gain": 6.2,
-    "pct": 84
+    "depth": 19.3,
+    "gain": 5,
+    "pct": 69
    },
-   "score": 52,
+   "score": 40,
    "verdict": "wait"
   },
   {
@@ -1107,44 +1104,44 @@
     {
      "id": "590:MT:SNTL",
      "w": 1,
-     "name": "Test 590",
-     "elev": 9395,
-     "lat": 45.27,
-     "lon": -111.43,
+     "name": "Lone Mountain",
+     "elev": 8820,
+     "lat": 45.27412,
+     "lon": -111.42692,
      "depth": [
-      25,
-      25,
-      25,
+      15,
+      16,
+      18,
+      17,
+      18,
+      18,
+      17,
+      16,
+      21,
+      22,
       28,
+      26,
       28,
-      30,
-      30,
-      30,
-      30,
-      30,
-      30,
-      34,
-      37,
-      37
+      26
      ],
-     "pct": 60
+     "pct": 89
     }
    ],
    "av": "gnfac",
-   "lat": 45.27,
-   "lon": -111.43,
+   "lat": 45.27412,
+   "lon": -111.42692,
    "forecast": {
-    "d1_5": 12,
-    "d6_7": 1.8,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=45.2700&lon=-111.4300"
+    "d1_5": 3.2,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=45.2741&lon=-111.4269"
    },
    "inputs": {
-    "depth": 37,
-    "gain": 7,
-    "pct": 60
+    "depth": 26,
+    "gain": 9,
+    "pct": 89
    },
-   "score": 63,
-   "verdict": "trail"
+   "score": 50,
+   "verdict": "wait"
   },
   {
    "id": "seeley-lake",
@@ -1155,44 +1152,44 @@
     {
      "id": "667:MT:SNTL",
      "w": 1,
-     "name": "Test 667",
-     "elev": 8553,
-     "lat": 47.2726,
-     "lon": -113.7563,
+     "name": "North Fork Jocko",
+     "elev": 6110,
+     "lat": 47.27258,
+     "lon": -113.75631,
      "depth": [
-      3,
-      9,
-      9,
-      11,
-      11,
-      11,
-      15,
-      15,
-      15,
-      15,
-      15,
-      15,
+      17,
+      19,
+      19,
+      18,
       23,
-      22
+      26,
+      29,
+      29,
+      36,
+      36,
+      49,
+      45,
+      47,
+      46
      ],
-     "pct": 100
+     "pct": 88
     }
    ],
    "av": "wcmac",
-   "lat": 47.2726,
-   "lon": -113.7563,
+   "lat": 47.27258,
+   "lon": -113.75631,
    "forecast": {
-    "d1_5": 15.1,
-    "d6_7": 3.9,
+    "d1_5": 44.7,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.2726&lon=-113.7563"
    },
    "inputs": {
-    "depth": 22,
-    "gain": 7,
-    "pct": 100
+    "depth": 46,
+    "gain": 17,
+    "pct": 88
    },
-   "score": 63,
-   "verdict": "trail"
+   "score": 95,
+   "verdict": "go"
   },
   {
    "id": "island-park",
@@ -1203,68 +1200,68 @@
     {
      "id": "860:ID:SNTL",
      "w": 0.6,
-     "name": "Test 860",
-     "elev": 9260,
-     "lat": 44.4,
-     "lon": -111.4,
+     "name": "White Elephant",
+     "elev": 7670,
+     "lat": 44.53267,
+     "lon": -111.41085,
      "depth": [
-      15,
-      14,
-      14,
-      14,
-      14,
-      14,
-      15,
-      15,
-      15,
-      15,
-      22,
+      18,
+      21,
+      20,
+      19,
+      19,
+      20,
+      20,
+      20,
+      20,
+      20,
       22,
       23,
-      22
+      25,
+      24
      ],
-     "pct": 63
+     "pct": 70
     },
     {
      "id": "546:ID:SNTL",
      "w": 0.4,
-     "name": "Test 546",
-     "elev": 8670,
-     "lat": 44.4,
-     "lon": -111.4,
+     "name": "Island Park",
+     "elev": 6300,
+     "lat": 44.4203,
+     "lon": -111.38512,
      "depth": [
+      10,
+      10,
+      10,
+      10,
+      10,
+      11,
+      12,
+      12,
       13,
-      12,
-      12,
-      12,
-      15,
-      15,
-      14,
       13,
-      13,
-      13,
-      12,
-      12,
-      12,
-      12
+      18,
+      18,
+      19,
+      18
      ],
-     "pct": 90
+     "pct": 89
     }
    ],
    "av": "gnfac",
-   "lat": 44.4,
-   "lon": -111.4,
+   "lat": 44.53267,
+   "lon": -111.41085,
    "forecast": {
-    "d1_5": 5.6,
-    "d6_7": 4.9,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=44.4000&lon=-111.4000"
+    "d1_5": 3.7,
+    "d6_7": 0,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=44.5327&lon=-111.4108"
    },
    "inputs": {
-    "depth": 18,
-    "gain": 4.2,
-    "pct": 74
+    "depth": 21.6,
+    "gain": 4.8,
+    "pct": 78
    },
-   "score": 43,
+   "score": 41,
    "verdict": "wait"
   },
   {
@@ -1276,44 +1273,44 @@
     {
      "id": "588:ID:SNTL",
      "w": 1,
-     "name": "Test 588",
-     "elev": 9062,
-     "lat": 46.6345,
-     "lon": -114.5807,
+     "name": "Lolo Pass",
+     "elev": 5280,
+     "lat": 46.63448,
+     "lon": -114.58072,
      "depth": [
-      19,
-      19,
-      18,
-      17,
-      17,
-      17,
-      17,
-      16,
-      16,
-      16,
+      7,
+      8,
+      8,
+      8,
+      8,
+      13,
       15,
-      17,
-      18,
-      18
+      16,
+      25,
+      25,
+      26,
+      24,
+      30,
+      28
      ],
-     "pct": 98
+     "pct": 74
     }
    ],
    "av": "wcmac",
-   "lat": 46.6345,
-   "lon": -114.5807,
+   "lat": 46.63448,
+   "lon": -114.58072,
    "forecast": {
-    "d1_5": 10.2,
-    "d6_7": 1.5,
+    "d1_5": 24.4,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=46.6345&lon=-114.5807"
    },
    "inputs": {
-    "depth": 18,
-    "gain": 1,
-    "pct": 98
+    "depth": 28,
+    "gain": 13,
+    "pct": 74
    },
-   "score": 47,
-   "verdict": "wait"
+   "score": 74,
+   "verdict": "go"
   },
   {
    "id": "lookout-pass",
@@ -1324,40 +1321,44 @@
     {
      "id": "594:ID:SNTL",
      "w": 1,
-     "name": "Test 594",
-     "elev": 8054,
-     "lat": 47.4579,
-     "lon": -115.7058,
+     "name": "Lookout",
+     "elev": 5180,
+     "lat": 47.45749,
+     "lon": -115.70457,
      "depth": [
-      33,
-      33,
-      33,
-      32,
-      32,
-      31,
-      30,
-      29,
-      29,
-      29,
-      29,
-      29,
-      28,
-      30
+      5,
+      5,
+      5,
+      6,
+      7,
+      9,
+      9,
+      9,
+      14,
+      12,
+      15,
+      14,
+      18,
+      20
      ],
-     "pct": 55
+     "pct": 65
     }
    ],
    "av": "ipac",
-   "lat": 47.4579,
-   "lon": -115.7058,
-   "forecast": null,
-   "inputs": {
-    "depth": 30,
-    "gain": 0,
-    "pct": 55
+   "lat": 47.45749,
+   "lon": -115.70457,
+   "forecast": {
+    "d1_5": 21.6,
+    "d6_7": 0.9,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=47.4575&lon=-115.7046"
    },
-   "score": 48,
-   "verdict": "wait"
+   "inputs": {
+    "depth": 20,
+    "gain": 11,
+    "pct": 65
+   },
+   "score": 62,
+   "verdict": "trail"
   },
   {
    "id": "stanley",
@@ -1368,43 +1369,43 @@
     {
      "id": "312:ID:SNTL",
      "w": 1,
-     "name": "Test 312",
-     "elev": 8417,
-     "lat": 44.3034,
-     "lon": -115.2345,
+     "name": "Banner Summit",
+     "elev": 7040,
+     "lat": 44.30342,
+     "lon": -115.23447,
      "depth": [
-      3,
-      3,
-      5,
-      11,
-      12,
-      12,
-      12,
-      19,
-      19,
-      19,
-      25,
-      25,
-      25,
-      25
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      18,
+      20,
+      24,
+      23,
+      24,
+      23,
+      26,
+      24
      ],
-     "pct": 95
+     "pct": 74
     }
    ],
    "av": "sac",
-   "lat": 44.3034,
-   "lon": -115.2345,
+   "lat": 44.30342,
+   "lon": -115.23447,
    "forecast": {
-    "d1_5": 6.3,
-    "d6_7": 4.4,
+    "d1_5": 17.1,
+    "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.3034&lon=-115.2345"
    },
    "inputs": {
-    "depth": 25,
-    "gain": 13,
-    "pct": 95
+    "depth": 24,
+    "gain": 6,
+    "pct": 74
    },
-   "score": 61,
+   "score": 58,
    "verdict": "trail"
   },
   {
@@ -1416,43 +1417,43 @@
     {
      "id": "370:ID:SNTL",
      "w": 1,
-     "name": "Test 370",
-     "elev": 9095,
-     "lat": 45.0432,
-     "lon": -116.1325,
+     "name": "Brundage Reservoir",
+     "elev": 6280,
+     "lat": 45.04315,
+     "lon": -116.13253,
      "depth": [
-      43,
-      43,
-      47,
-      47,
-      47,
-      47,
-      46,
-      46,
-      45,
-      45,
-      49,
-      56,
-      57,
-      57
+      22,
+      22,
+      21,
+      21,
+      21,
+      22,
+      25,
+      26,
+      30,
+      30,
+      36,
+      35,
+      37,
+      35
      ],
-     "pct": 70
+     "pct": 103
     }
    ],
    "av": "pac",
-   "lat": 45.0432,
-   "lon": -116.1325,
+   "lat": 45.04315,
+   "lon": -116.13253,
    "forecast": {
-    "d1_5": 6.5,
-    "d6_7": 3.2,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=45.0432&lon=-116.1325"
+    "d1_5": 18,
+    "d6_7": 1.1,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=45.0431&lon=-116.1325"
    },
    "inputs": {
-    "depth": 57,
-    "gain": 11,
-    "pct": 70
+    "depth": 35,
+    "gain": 10,
+    "pct": 103
    },
-   "score": 72,
+   "score": 77,
    "verdict": "go"
   },
   {
@@ -1464,44 +1465,44 @@
     {
      "id": "484:ID:SNTL",
      "w": 1,
-     "name": "Test 484",
-     "elev": 9332,
-     "lat": 42.05,
-     "lon": -111.6,
+     "name": "Franklin Basin",
+     "elev": 8140,
+     "lat": 42.0505,
+     "lon": -111.6012,
      "depth": [
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      27,
-      26
+      14,
+      24,
+      29,
+      26,
+      25,
+      24,
+      24,
+      23,
+      30,
+      32,
+      33,
+      32,
+      34,
+      31
      ],
-     "pct": 69
+     "pct": 101
     }
    ],
    "av": "uac",
-   "lat": 42.05,
-   "lon": -111.6,
+   "lat": 42.0505,
+   "lon": -111.6012,
    "forecast": {
-    "d1_5": 9,
-    "d6_7": 2.6,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=42.0500&lon=-111.6000"
+    "d1_5": 6.5,
+    "d6_7": 0.1,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=42.0505&lon=-111.6012"
    },
    "inputs": {
-    "depth": 26,
-    "gain": 0,
-    "pct": 69
+    "depth": 31,
+    "gain": 7,
+    "pct": 101
    },
-   "score": 47,
-   "verdict": "wait"
+   "score": 59,
+   "verdict": "trail"
   },
   {
    "id": "logan-canyon",
@@ -1512,43 +1513,43 @@
     {
      "id": "823:UT:SNTL",
      "w": 1,
-     "name": "Test 823",
-     "elev": 9372,
-     "lat": 41.8983,
-     "lon": -111.6296,
+     "name": "Tony Grove Lake",
+     "elev": 8450,
+     "lat": 41.89833,
+     "lon": -111.62957,
      "depth": [
-      41,
-      41,
-      41,
-      41,
-      41,
-      41,
-      41,
-      41,
-      44,
-      44,
-      46,
-      53,
-      52,
-      54
+      17,
+      29,
+      29,
+      27,
+      25,
+      25,
+      24,
+      23,
+      34,
+      37,
+      38,
+      36,
+      40,
+      37
      ],
-     "pct": 64
+     "pct": 81
     }
    ],
    "av": "uac",
-   "lat": 41.8983,
-   "lon": -111.6296,
+   "lat": 41.89833,
+   "lon": -111.62957,
    "forecast": {
-    "d1_5": 2.4,
-    "d6_7": 3.2,
+    "d1_5": 6.1,
+    "d6_7": 0.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
    },
    "inputs": {
-    "depth": 54,
+    "depth": 37,
     "gain": 13,
-    "pct": 64
+    "pct": 81
    },
-   "score": 69,
+   "score": 64,
    "verdict": "trail"
   },
   {
@@ -1560,43 +1561,43 @@
     {
      "id": "634:UT:SNTL",
      "w": 1,
-     "name": "Test 634",
-     "elev": 8528,
-     "lat": 41.4655,
-     "lon": -111.4969,
+     "name": "Monte Cristo",
+     "elev": 8930,
+     "lat": 41.46547,
+     "lon": -111.49688,
      "depth": [
-      20,
+      16,
+      31,
+      33,
+      30,
+      29,
+      28,
+      27,
       26,
-      25,
-      25,
-      25,
-      31,
-      31,
-      31,
-      31,
-      31,
-      29,
-      29,
-      31,
-      31
+      35,
+      40,
+      38,
+      35,
+      36,
+      35
      ],
-     "pct": 96
+     "pct": 103
     }
    ],
    "av": "uac",
-   "lat": 41.4655,
-   "lon": -111.4969,
+   "lat": 41.46547,
+   "lon": -111.49688,
    "forecast": {
-    "d1_5": 8.1,
-    "d6_7": 2.4,
+    "d1_5": 6.7,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.4655&lon=-111.4969"
    },
    "inputs": {
-    "depth": 31,
-    "gain": 0,
-    "pct": 96
+    "depth": 35,
+    "gain": 8,
+    "pct": 103
    },
-   "score": 55,
+   "score": 63,
    "verdict": "trail"
   },
   {
@@ -1608,44 +1609,44 @@
     {
      "id": "828:UT:SNTL",
      "w": 1,
-     "name": "Test 828",
-     "elev": 8329,
+     "name": "Trial Lake",
+     "elev": 9970,
      "lat": 40.678,
-     "lon": -110.9487,
+     "lon": -110.94873,
      "depth": [
-      38,
-      38,
-      45,
-      50,
-      50,
-      55,
-      54,
-      54,
-      60,
-      60,
-      61,
-      60,
-      60,
-      60
+      12,
+      23,
+      30,
+      25,
+      23,
+      21,
+      20,
+      18,
+      22,
+      23,
+      22,
+      24,
+      26,
+      24
      ],
-     "pct": 101
+     "pct": 80
     }
    ],
    "av": "uac",
    "lat": 40.678,
-   "lon": -110.9487,
+   "lon": -110.94873,
    "forecast": {
-    "d1_5": 10.7,
-    "d6_7": 0.8,
+    "d1_5": 7.3,
+    "d6_7": 0.4,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
    },
    "inputs": {
-    "depth": 60,
-    "gain": 6,
-    "pct": 101
+    "depth": 24,
+    "gain": 4,
+    "pct": 80
    },
-   "score": 77,
-   "verdict": "go"
+   "score": 47,
+   "verdict": "wait"
   },
   {
    "id": "strawberry",
@@ -1656,43 +1657,43 @@
     {
      "id": "795:UT:SNTL",
      "w": 1,
-     "name": "Test 795",
-     "elev": 8784,
-     "lat": 40.1648,
-     "lon": -111.2067,
+     "name": "Strawberry Divide",
+     "elev": 8100,
+     "lat": 40.16483,
+     "lon": -111.20665,
      "depth": [
+      7,
+      17,
+      17,
+      15,
+      14,
       14,
       13,
-      12,
-      12,
-      12,
-      18,
-      18,
-      17,
+      13,
+      14,
       16,
-      16,
-      20,
-      19,
-      19,
-      19
+      15,
+      14,
+      14,
+      14
      ],
-     "pct": 104
+     "pct": 81
     }
    ],
    "av": "uac",
-   "lat": 40.1648,
-   "lon": -111.2067,
+   "lat": 40.16483,
+   "lon": -111.20665,
    "forecast": {
-    "d1_5": 5.7,
-    "d6_7": 12.3,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=40.1648&lon=-111.2067"
+    "d1_5": 4.7,
+    "d6_7": 0.2,
+    "link": "https://forecast.weather.gov/MapClick.php?lat=40.1648&lon=-111.2066"
    },
    "inputs": {
-    "depth": 19,
+    "depth": 14,
     "gain": 1,
-    "pct": 104
+    "pct": 81
    },
-   "score": 52,
+   "score": 34,
    "verdict": "wait"
   }
  ]
