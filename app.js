@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=5';
+import { areaInputs, score, verdict } from './score.js?v=6';
 
 // ---- settings you can change ----
 const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -85,7 +85,7 @@ function avyPill(a) {
   const l = a.avy?.level;
   if (!AVYLVL[l]) return '';
   const [name, bg, fg] = AVYLVL[l];
-  return `<span class="avy" style="background:${bg};color:${fg}" title="Avalanche danger: ${l} ${name}${a.avy.zone ? ' — ' + esc(a.avy.zone) : ''}">Avy ${l} · ${name}</span>`;
+  return `<span class="avy" style="background:${bg};color:${fg}" title="Avalanche danger: ${l} ${name}${a.avy.zone && !/zone$/i.test(a.avy.zone) ? ' — ' + esc(a.avy.zone) : ''}">Avy ${l} · ${name}</span>`;
 }
 
 function spark(st) {
@@ -117,7 +117,7 @@ function row(a, i) {
  <div class="key"><span style="--c:var(--ice)">Base</span><span style="--c:var(--mut)">vs. normal${a.inputs.pct != null ? ' ' + a.inputs.pct + '%' : ''}</span><span style="--c:var(--wait)">Last 7 days</span><span style="--c:var(--fc)">Forecast${fc ? ` ${inch(fc.d1_5)} + ${inch(fc.d6_7)}` : ' missing'}</span></div>
  <p class="sub" style="margin:10px 0 0">${esc(a.sub)}</p>
  <div class="sts">${a.stations.map(st => `<div class="st"><span><a href="https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=${Number(String(st.id).split(':')[0])}">${esc(st.name || st.id)}</a>${st.elev ? ` · ${Number(st.elev).toLocaleString()} ft` : ''}<br><span class="sub">${inch((st.depth || []).filter(v => v != null).at(-1))} now${st.pct != null ? ` · ${Number(st.pct)}% of normal` : ''}${st.stale ? ' · old reading' : ''}</span></span>${spark(st)}</div>`).join('')}</div>
- <div class="links">${fc?.link ? `<a href="${esc(safe(fc.link))}">NWS forecast</a>` : ''}${a.avy?.link ? `<a href="${esc(safe(a.avy.link))}">${esc(a.avy.zone ? a.avy.zone + ' avalanche forecast' : 'Avalanche forecast')}</a>` : av ? `<a href="${esc(safe(av[1]))}">${esc(av[0])}</a>` : '<span class="sub">No avalanche center covers this range</span>'}</div>
+ <div class="links">${fc?.link ? `<a href="${esc(safe(fc.link))}">NWS forecast</a>` : ''}${a.avy?.link ? `<a href="${esc(safe(a.avy.link))}">${esc(a.avy.zone && !/zone$/i.test(a.avy.zone) ? a.avy.zone + ' avalanche forecast' : (a.avy.center || 'Avalanche') + ' forecast')}</a>` : av ? `<a href="${esc(safe(av[1]))}">${esc(av[0])}</a>` : '<span class="sub">No avalanche center covers this range</span>'}</div>
 </div>
 </li>`;
 }
