@@ -32,6 +32,9 @@ button,input,select{font:inherit;color:inherit}
 .brand{font:700 15px Outfit,sans-serif;opacity:.9;letter-spacing:.01em}
 .top h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-top:10px;max-width:26ch}
 .meta{margin-top:10px;font-size:14px;color:#d6e6f8}
+.news{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:6px;max-width:60ch}
+.news li{background:#ffffff1f;border-radius:10px;padding:8px 12px;font-size:15px;line-height:1.35}
+.news a{color:#fff;font-weight:600}
 </style>
 <header class="top">
 <svg viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L110 30 L200 55 L330 6 L460 50 L550 22 L680 62 L810 14 L920 48 L1040 20 L1200 56 L1200 70Z" fill="#fff"/></svg>
@@ -39,6 +42,7 @@ button,input,select{font:inherit;color:inherit}
 <div class="brand">Sled Report</div>
 <h1 id="headline">Loading the latest snow…</h1>
 <div class="meta" id="meta"></div>
+<ul class="news" id="news" aria-label="Snow news"></ul>
 </div>
 </header>
 
@@ -88,7 +92,16 @@ button,input,select{font:inherit;color:inherit}
 <datalist id="towns"></datalist>
 
 <style>
-.results{padding:22px 0 10px}
+.results{padding:18px 0 10px}
+.explain{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:14px}
+.explain summary{cursor:pointer;padding:12px 14px;font-size:15px;list-style-position:inside}
+.explain summary span{color:var(--mut)}
+.ex-body{padding:0 14px 14px;display:grid;gap:12px;font-size:15px}
+.ex-bars{display:grid;gap:8px}
+.ex-bars b{display:inline-block;min-width:1.8em;font:700 16px Outfit,sans-serif}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;background:var(--c);margin-right:8px}
+.ex-v{display:grid;gap:6px}.ex-v .badge{margin-right:6px;min-width:3.4em;text-align:center}
+.badge.sm{width:auto;height:auto;padding:3px 8px;border-radius:8px;font-size:14px;display:inline-block}
 .count{font-size:14px;color:var(--mut);margin:0 0 10px}
 .list{display:grid;gap:10px;list-style:none;margin:0;padding:0}
 .area{background:var(--card);border-radius:14px;border:1px solid var(--line)}
@@ -119,6 +132,18 @@ button,input,select{font:inherit;color:inherit}
 @media(max-width:520px){.head{grid-template-columns:48px minmax(0,1fr) auto;gap:10px}.badge{width:48px;height:48px;font-size:21px;border-radius:12px}.nm{font-size:17px}}
 </style>
 <main class="results w">
+<details class="explain">
+<summary><b>What's the score?</b> <span>0–100 on whether it's worth the drive. Tap for how it works.</span></summary>
+<div class="ex-body">
+<div class="ex-bars">
+ <div><span class="sw" style="--c:var(--ice)"></span><b>40</b> Base depth <span class="sub">— how much snow is on the ground. Full marks at 48″.</span></div>
+ <div><span class="sw" style="--c:var(--mut)"></span><b>20</b> Snowpack vs. normal <span class="sub">— is this a good year or a thin one, compared with the 30-year normal for today's date.</span></div>
+ <div><span class="sw" style="--c:var(--wait)"></span><b>15</b> Last 7 days <span class="sub">— fresh snow that fell this week. Full marks at 18″.</span></div>
+ <div><span class="sw" style="--c:var(--fc)"></span><b>25</b> Next 7 days <span class="sub">— snow in the Weather Service forecast. Full marks at 24″.</span></div>
+</div>
+<div class="ex-v"><div><span class="badge go sm">70+</span> Go — load the trailer</div><div><span class="badge trail sm">55–69</span> Trail riding is fine, off-trail is thin</div><div><span class="badge wait sm">&lt;55</span> Wait for more snow</div></div>
+</div>
+</details>
 <p class="count" id="count"></p>
 <ol class="list" id="list"></ol>
 </main>
@@ -148,6 +173,6 @@ button,input,select{font:inherit;color:inherit}
 <p class="fine">This is a snow check, not a safety call. Storms bring wind and avalanche danger — read the avalanche forecast before going off-trail. Snowpack: USDA NRCS SNOTEL. Forecast: NOAA National Weather Service. Town search: © OpenStreetMap contributors.</p>
 </footer>
 
-<script type="module" src="app.js?v=3"></script>
+<script type="module" src="app.js?v=4"></script>
 </body>
 </html>

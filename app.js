@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=3';
+import { areaInputs, score, verdict } from './score.js?v=4';
 
 // ---- settings you can change ----
 const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -92,7 +92,7 @@ function row(a, i) {
   const s = a.s, fc = a.forecast;
   const av = AVY[a.av];
   const segs = `<i style="width:${s.depth}%;background:var(--ice)"></i><i style="width:${s.pct}%;background:var(--mut)"></i><i style="width:${s.gain}%;background:var(--wait)"></i><i style="width:${s.fc}%;background:var(--fc)"></i>`;
-  return `<li class="area${open.has(a.id) ? ' open' : ''}" data-id="${esc(a.id)}">
+  return `<li class="area${open.has(a.id) ? ' open' : ''}" id="a-${esc(a.id)}" data-id="${esc(a.id)}">
 <div style="display:flex;align-items:center">
 <button class="head" style="flex:1" type="button" aria-expanded="${open.has(a.id)}" data-toggle>
  <span class="badge ${a.v.key}" aria-label="Score ${s.total}">${s.total}</span>
@@ -116,6 +116,7 @@ function row(a, i) {
 
 function render() {
   const list = visible();
+  news(list.length ? list : DATA.areas.map(enrich).filter(a => a.s));
   $('#list').innerHTML = list.length ? list.map(row).join('') : `<li class="empty">No areas match. Try a longer drive, more states, or turn off favorites.</li>`;
   const total = DATA.areas.length;
   $('#count').textContent = `${list.length} of ${total} areas${from && maxDrive < 20 ? ` within ~${maxDrive} hr of ${from.name}` : ''}`;
@@ -126,6 +127,26 @@ function render() {
     : go.length >= 2 ? `${go[0].name} and ${go[1].name} lead${where} — load the trailer`
     : go.length === 1 ? `${go[0].name} is the call${where} at ${go[0].s.total}`
     : `Nothing's a Go yet${where} — ${best.name} is closest at ${best.s.total}`;
+}
+
+function news(list) {
+  const items = [];
+  const g24 = a => {
+    let t = 0, w = 0;
+    for (const st of a.stations) { const d = (st.depth || []).filter(v => v != null); if (d.length > 1) { t += st.w * Math.max(0, d.at(-1) - d.at(-2)); w += st.w; } }
+    return w ? t / w : 0;
+  };
+  const top = (arr, f) => arr.map(a => [a, f(a)]).filter(x => x[1] != null).sort((x, y) => y[1] - x[1])[0];
+  const link = a => `<a href="#a-${esc(a.id)}" data-jump="${esc(a.id)}">${esc(a.name)}</a>`;
+  const used = new Set();
+  const fell = top(list, g24);
+  if (fell && fell[1] >= 3) { items.push(`${link(fell[0])} picked up about ${Math.round(fell[1])}″ in the last day.`); used.add(fell[0].id); }
+  const soon = top(list.filter(a => !used.has(a.id)), a => a.forecast?.d1_2 ?? null);
+  if (soon && soon[1] >= 4) { items.push(`${link(soon[0])} could get ${Math.round(soon[1])}″ in the next 2 days.`); used.add(soon[0].id); }
+  const week = top(list.filter(a => !used.has(a.id)), a => a.forecast?.d1_5 ?? null);
+  if (week && week[1] >= 8) items.push(`${link(week[0])} has ${Math.round(week[1])}″ in the 5-day forecast.`);
+  if (!items.length) items.push('Quiet stretch — no big storms in the next few days.');
+  $('#news').innerHTML = items.map(t => `<li>${t}</li>`).join('');
 }
 
 function renderStates() {
@@ -196,6 +217,15 @@ function bind() {
       open.has(id) ? open.delete(id) : open.add(id);
       li.classList.toggle('open'); li.querySelector('[data-toggle]').setAttribute('aria-expanded', open.has(id));
     }
+  });
+  $('#news').addEventListener('click', e => {
+    const l = e.target.closest('[data-jump]'); if (!l) return;
+    e.preventDefault();
+    const id = l.dataset.jump;
+    let li = document.getElementById('a-' + id);
+    if (!li) { states.clear(); favOnly = false; maxDrive = 20; store.set('states', []); store.set('favOnly', false); store.set('drive', 20); $('#favOnly').setAttribute('aria-pressed', false); renderStates(); renderFrom(); render(); li = document.getElementById('a-' + id); }
+    open.add(id); render(); li = document.getElementById('a-' + id);
+    li?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
   if (TIP_URL && safe(TIP_URL) !== '#') { $('#tipLink').href = TIP_URL; $('#tip').hidden = false; }
 }

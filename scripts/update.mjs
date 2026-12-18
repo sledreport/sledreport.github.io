@@ -82,7 +82,7 @@ export function sumSnow(values, now = new Date()) {
   // values: [{validTime:"2026-12-17T12:00:00+00:00/PT6H", value: mm}]
   const start = now.getTime();
   const day = 864e5;
-  let d1_5 = 0, d6_7 = 0, any = false;
+  let d1_2 = 0, d1_5 = 0, d6_7 = 0, any = false;
   for (const v of values || []) {
     if (v.value == null) continue;
     const [t, dur] = v.validTime.split('/');
@@ -93,12 +93,13 @@ export function sumSnow(values, now = new Date()) {
     // split the period's amount across the windows it overlaps
     const amt = v.value / MM_PER_IN;
     const overlap = (a, b) => Math.max(0, Math.min(t1, b) - Math.max(t0, a)) / (t1 - t0);
+    d1_2 += amt * overlap(start, start + 2 * day);
     d1_5 += amt * overlap(start, start + 5 * day);
     d6_7 += amt * overlap(start + 5 * day, start + 7 * day);
     any = true;
   }
   if (!any) return null;
-  return { d1_5: Math.round(d1_5 * 10) / 10, d6_7: Math.round(d6_7 * 10) / 10 };
+  return { d1_2: Math.round(d1_2 * 10) / 10, d1_5: Math.round(d1_5 * 10) / 10, d6_7: Math.round(d6_7 * 10) / 10 };
 }
 
 async function nwsForecast(lat, lon) {
