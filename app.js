@@ -212,7 +212,6 @@ async function start() {
   window.__day = (DATA.updated || '').slice(0, 10);
   const up = DATA.updated ? new Date(DATA.updated) : null;
   $('#meta').textContent = `${up ? 'Updated ' + up.toLocaleString([], { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' · ' : ''}${DATA.areas.length} riding areas · SNOTEL snowpack + National Weather Service forecast`;
-  $('#sample').hidden = !DATA.sample;
   renderStates(); renderFrom(); render();
 }
 start();

@@ -13,6 +13,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#f4f7fb,#0a1524);--card:light-dark(#ffffff,#12233a);--ink:light-dark(#0f1b2d,#eef4fb);--mut:light-dark(#56657c,#9fb0c6);--line:light-dark(#dde5ef,#22364f);--band:light-dark(#2f7fd1,#13365e);--ice:light-dark(#1f6fc4,#5ea6ee);--go:light-dark(#18794a,#43c27f);--trail:light-dark(#a85a06,#f0a64a);--wait:light-dark(#c42f26,#ff7a70);--fc:light-dark(#6d45cc,#a98bf0);--chip:light-dark(#e8eef6,#1b3150)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
 a{color:var(--ice)}
@@ -31,7 +32,6 @@ button,input,select{font:inherit;color:inherit}
 .brand{font:700 15px Outfit,sans-serif;opacity:.9;letter-spacing:.01em}
 .top h1{font-size:clamp(28px,4.4vw,44px);font-weight:800;margin-top:10px;max-width:26ch}
 .meta{margin-top:10px;font-size:14px;color:#d6e6f8}
-.sample{display:inline-block;margin-top:10px;font-size:13px;background:#ffffff26;border-radius:6px;padding:3px 8px}
 </style>
 <header class="top">
 <svg viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L110 30 L200 55 L330 6 L460 50 L550 22 L680 62 L810 14 L920 48 L1040 20 L1200 56 L1200 70Z" fill="#fff"/></svg>
@@ -39,7 +39,6 @@ button,input,select{font:inherit;color:inherit}
 <div class="brand">Sled Report</div>
 <h1 id="headline">Loading the latest snow…</h1>
 <div class="meta" id="meta"></div>
-<div class="sample" id="sample" hidden>Sample numbers for preview — live data starts once the site is online.</div>
 </div>
 </header>
 

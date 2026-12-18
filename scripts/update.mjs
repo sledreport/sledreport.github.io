@@ -153,7 +153,7 @@ async function main() {
     if (!MOCK) await new Promise(r => setTimeout(r, 300));
   }
 
-  const data = { updated: new Date().toISOString(), ...(MOCK ? { sample: true } : {}), sources: { snowpack: 'USDA NRCS SNOTEL', forecast: 'National Weather Service' }, problems, areas: out };
+  const data = { updated: new Date().toISOString(), sources: { snowpack: 'USDA NRCS SNOTEL', forecast: 'National Weather Service' }, problems, areas: out };
   await writeFile(new URL('data.json', ROOT), JSON.stringify(data, null, 1) + '\n');
   console.log(`Wrote ${out.length} areas. ${problems.length} problems.`);
   for (const p of problems) console.log(' -', p);
