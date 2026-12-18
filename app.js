@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=6';
+import { areaInputs, score, verdict } from './score.js?v=7';
 
 // ---- settings you can change ----
 const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -80,12 +80,21 @@ function visible() {
   return list.sort(by[sortBy] || by.score);
 }
 
-const AVYLVL = { 1: ['Low', '#50b848', '#0f1b2d'], 2: ['Moderate', '#fff200', '#0f1b2d'], 3: ['Considerable', '#f7941e', '#0f1b2d'], 4: ['High', '#ed1c24', '#ffffff'], 5: ['Extreme', '#231f20', '#ffffff'] };
+const AVYLVL = { 1: ['Low', '#50b848', 'check'], 2: ['Moderate', '#fff200', 'one'], 3: ['Considerable', '#f7941e', 'two'], 4: ['High', '#ed1c24', 'x'], 5: ['Extreme', '#231f20', 'x'] };
+function avyIcon(level) {
+  const [name, fill, mark] = AVYLVL[level];
+  const ink = level === 5 ? '#ed1c24' : '#111';
+  const marks = {
+    check: `<path d="M11 21 l4 4 l7 -9" fill="none" stroke="${ink}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`,
+    one: `<rect x="15.2" y="11" width="3.6" height="10" rx="1.6" fill="${ink}"/><circle cx="17" cy="25" r="2" fill="${ink}"/>`,
+    two: `<rect x="11.7" y="11" width="3.6" height="10" rx="1.6" fill="${ink}"/><circle cx="13.5" cy="25" r="2" fill="${ink}"/><rect x="18.7" y="11" width="3.6" height="10" rx="1.6" fill="${ink}"/><circle cx="20.5" cy="25" r="2" fill="${ink}"/>`,
+    x: `<path d="M12 12 L22 22 M22 12 L12 22" stroke="${ink}" stroke-width="3.4" stroke-linecap="round" transform="translate(0 1)"/>`,
+  };
+  return `<svg class="avy" viewBox="0 0 34 34" width="30" height="30" role="img" aria-label="Avalanche danger ${level}, ${name}"><title>Avalanche danger ${level} – ${name}</title><path d="M17 1.5 L32.5 17 L17 32.5 L1.5 17 Z" fill="${fill}" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/>${marks[mark]}</svg>`;
+}
 function avyPill(a) {
   const l = a.avy?.level;
-  if (!AVYLVL[l]) return '';
-  const [name, bg, fg] = AVYLVL[l];
-  return `<span class="avy" style="background:${bg};color:${fg}" title="Avalanche danger: ${l} ${name}${a.avy.zone && !/zone$/i.test(a.avy.zone) ? ' — ' + esc(a.avy.zone) : ''}">Avy ${l} · ${name}</span>`;
+  return AVYLVL[l] ? avyIcon(l) : '';
 }
 
 function spark(st) {
