@@ -1,7 +1,7 @@
-import { areaInputs, score, verdict } from './score.js?v=8';
+import { areaInputs, score, verdict } from './score.js?v=9';
 
 // ---- settings you can change ----
-const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
+const TIP_URL = 'https://venmo.com/u/sled-report'; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
 const AVY = {
   caic: ['CAIC avalanche forecast', 'https://avalanche.state.co.us'],
   btac: ['Bridger-Teton avalanche', 'https://bridgertetonavalanchecenter.org'],
