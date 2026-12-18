@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:52:18.343Z",
+ "updated": "2026-12-18T00:31:14.306Z",
  "sources": {
   "snowpack": "USDA NRCS SNOTEL",
   "forecast": "National Weather Service"
@@ -67,6 +67,7 @@
    "lat": 40.5374,
    "lon": -106.67655,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 4.7,
     "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.5374&lon=-106.6766"
@@ -115,6 +116,7 @@
    "lat": 40.53285,
    "lon": -105.88747,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 3.8,
     "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.5329&lon=-105.8875"
@@ -188,6 +190,7 @@
    "lat": 40.34734,
    "lon": -106.0952,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 2.5,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.3473&lon=-106.0952"
@@ -261,6 +264,7 @@
    "lat": 39.48917,
    "lon": -106.17154,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 3.6,
     "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.4892&lon=-106.1715"
@@ -334,6 +338,7 @@
    "lat": 39.05738,
    "lon": -108.05756,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 4.7,
     "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0574&lon=-108.0576"
@@ -382,6 +387,7 @@
    "lat": 39.01467,
    "lon": -107.04933,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 15.2,
     "d6_7": 1.3,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0147&lon=-107.0493"
@@ -430,6 +436,7 @@
    "lat": 38.48864,
    "lon": -106.33967,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 4.4,
     "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=38.4886&lon=-106.3397"
@@ -478,6 +485,7 @@
    "lat": 37.89168,
    "lon": -107.71389,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 8.7,
     "d6_7": 0.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.8917&lon=-107.7139"
@@ -526,6 +534,7 @@
    "lat": 37.47903,
    "lon": -106.80234,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 9.2,
     "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.4790&lon=-106.8023"
@@ -599,6 +608,7 @@
    "lat": 41.36038,
    "lon": -106.23038,
    "forecast": {
+    "d1_2": 0.1,
     "d1_5": 3.7,
     "d6_7": 0.7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.3604&lon=-106.2304"
@@ -647,6 +657,7 @@
    "lat": 41.11179,
    "lon": -107.17043,
    "forecast": {
+    "d1_2": 0.1,
     "d1_5": 5.9,
     "d6_7": 0.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.1118&lon=-107.1704"
@@ -695,6 +706,7 @@
    "lat": 43.74902,
    "lon": -110.0578,
    "forecast": {
+    "d1_2": 4,
     "d1_5": 10.8,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=43.7490&lon=-110.0578"
@@ -768,6 +780,7 @@
    "lat": 42.52516,
    "lon": -110.66148,
    "forecast": {
+    "d1_2": 0.1,
     "d1_5": 5.2,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.5252&lon=-110.6615"
@@ -816,6 +829,7 @@
    "lat": 42.69525,
    "lon": -108.89572,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 0.8,
     "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.6953&lon=-108.8957"
@@ -864,6 +878,7 @@
    "lat": 44.67881,
    "lon": -107.5811,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 1.8,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.6788&lon=-107.5811"
@@ -937,6 +952,7 @@
    "lat": 44.10772,
    "lon": -103.97688,
    "forecast": {
+    "d1_2": 0.2,
     "d1_5": 0.2,
     "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.1077&lon=-103.9769"
@@ -1010,6 +1026,7 @@
    "lat": 45.06235,
    "lon": -109.94488,
    "forecast": {
+    "d1_2": 7.4,
     "d1_5": 20.4,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0624&lon=-109.9449"
@@ -1083,6 +1100,7 @@
    "lat": 44.58623,
    "lon": -111.11627,
    "forecast": {
+    "d1_2": 0.7,
     "d1_5": 5.3,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.5862&lon=-111.1163"
@@ -1131,6 +1149,7 @@
    "lat": 45.27412,
    "lon": -111.42692,
    "forecast": {
+    "d1_2": 0.1,
     "d1_5": 3.2,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.2741&lon=-111.4269"
@@ -1179,6 +1198,7 @@
    "lat": 47.27258,
    "lon": -113.75631,
    "forecast": {
+    "d1_2": 22.5,
     "d1_5": 44.7,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.2726&lon=-113.7563"
@@ -1252,6 +1272,7 @@
    "lat": 44.53267,
    "lon": -111.41085,
    "forecast": {
+    "d1_2": 0.2,
     "d1_5": 3.7,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.5327&lon=-111.4108"
@@ -1300,6 +1321,7 @@
    "lat": 46.63448,
    "lon": -114.58072,
    "forecast": {
+    "d1_2": 14.1,
     "d1_5": 24.4,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=46.6345&lon=-114.5807"
@@ -1348,6 +1370,7 @@
    "lat": 47.45749,
    "lon": -115.70457,
    "forecast": {
+    "d1_2": 7.4,
     "d1_5": 21.6,
     "d6_7": 1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.4575&lon=-115.7046"
@@ -1396,6 +1419,7 @@
    "lat": 44.30342,
    "lon": -115.23447,
    "forecast": {
+    "d1_2": 9.4,
     "d1_5": 17.1,
     "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.3034&lon=-115.2345"
@@ -1444,6 +1468,7 @@
    "lat": 45.04315,
    "lon": -116.13253,
    "forecast": {
+    "d1_2": 9.3,
     "d1_5": 18,
     "d6_7": 1.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0431&lon=-116.1325"
@@ -1492,6 +1517,7 @@
    "lat": 42.0505,
    "lon": -111.6012,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 6.6,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.0505&lon=-111.6012"
@@ -1540,6 +1566,7 @@
    "lat": 41.89833,
    "lon": -111.62957,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 6.2,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
@@ -1588,6 +1615,7 @@
    "lat": 41.46547,
    "lon": -111.49688,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 6.7,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.4655&lon=-111.4969"
@@ -1636,6 +1664,7 @@
    "lat": 40.678,
    "lon": -110.94873,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 7.3,
     "d6_7": 0.4,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
@@ -1684,6 +1713,7 @@
    "lat": 40.16483,
    "lon": -111.20665,
    "forecast": {
+    "d1_2": 0,
     "d1_5": 4.7,
     "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.1648&lon=-111.2066"
