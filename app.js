@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=7';
+import { areaInputs, score, verdict } from './score.js?v=8';
 
 // ---- settings you can change ----
 const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -94,7 +94,7 @@ function avyIcon(level) {
 }
 function avyPill(a) {
   const l = a.avy?.level;
-  return AVYLVL[l] ? avyIcon(l) : '';
+  return AVYLVL[l] ? `<span class="avyw">${avyIcon(l).replace('width="30" height="30"', 'width="24" height="24"')}<span>${AVYLVL[l][0]}</span></span>` : '';
 }
 
 function spark(st) {
