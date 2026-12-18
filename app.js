@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js';
+import { areaInputs, score, verdict } from './score.js?v=3';
 
 // ---- settings you can change ----
 const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
