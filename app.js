@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=10';
+import { areaInputs, score, verdict } from './score.js?v=11';
 
 // ---- settings you can change ----
 const TIP_URL = 'https://venmo.com/u/sled-report'; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -39,28 +39,28 @@ const fmtHrs = h => (h == null ? '' : h < 1 ? 'under 1 hr' : `~${Math.round(h)} 
 const inch = v => (v == null ? '–' : `${Math.round(v)}″`);
 const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
-// ---- the conditions summary on each area ----
+// ---- the one or two things worth knowing about each area ----
 function summary(a, fcTotal) {
   const { depth, gain, pct } = a.inputs;
   const d = Math.round(depth), g = Math.round(gain), f = Math.round(fcTotal || 0);
-  const out = [];
-  if (depth < 12) out.push(`Very thin base at ${d}″. Expect rocks and limited grooming.`);
-  else if (depth < 18) out.push(`Thin base at ${d}″. Stick to groomed trails.`);
-  else if (depth < 30) out.push(`${d}″ base is enough for trail riding; off the trail is still thin.`);
-  else if (depth < 48) out.push(`Good ${d}″ base for trails; off-trail riding is possible in deeper spots.`);
-  else out.push(`Deep ${d}″ base. Off-trail riding is open.`);
-  if (pct != null) out.push(pct < 70 ? `Snowpack is below normal for the date (${pct}%).` : pct > 110 ? `Snowpack is above normal for the date (${pct}%).` : `Snowpack is near normal for the date (${pct}%).`);
-  if (g >= 6) out.push(`Picked up ${g}″ of new snow this week.`);
-  else if (g <= 1) out.push('No new snow this week.');
-  const soon = a.forecast?.d1_2;
-  if (a.forecast) {
-    if (soon != null && soon >= 4) out.push(`About ${Math.round(soon)}″ expected in the next 2 days.`);
-    else if (f >= 10) out.push(`About ${f}″ in the 7-day forecast.`);
-    else if (f < 2) out.push('Little or no snow in the forecast.');
-  }
-  const l = a.avy?.level;
-  if (l >= 3) out.push(`Avalanche danger is ${AVYLVL[l][0]}. Check the forecast before leaving the trail.`);
-  return out.join(' ');
+  const soon = a.forecast?.d1_2 ?? null, l = a.avy?.level;
+  const notes = [];
+  const add = (p, t) => notes.push([p, t]);
+  if (l >= 4) add(100, `${AVYLVL[l][0]} avalanche danger. Stay on the trail.`);
+  if (soon != null && soon >= 8) add(90, `Big storm coming, about ${Math.round(soon)}″ in the next 2 days.`);
+  if (depth < 12) add(85, 'Very thin base. Expect rocks and limited grooming.');
+  if (g >= 12) add(80, `Picked up ${g}″ of fresh snow this week.`);
+  if (l === 3) add(70, 'Considerable avalanche danger. Check the forecast before leaving the trail.');
+  if (a.forecast && f >= 15 && !(soon != null && soon >= 8)) add(65, `About ${f}″ in the 7-day forecast.`);
+  if (pct != null && pct < 65) add(60, `Snowpack is well below normal for the date (${pct}%).`);
+  if (depth >= 48) add(55, 'Deep base. Off-trail is open.');
+  else if (depth >= 18 && depth < 30) add(50, 'Trails are rideable; off the trail is still thin.');
+  else if (depth >= 12 && depth < 18) add(50, 'Thin base, so stick to groomed trails.');
+  if (g <= 1 && a.forecast && f < 2) add(45, 'No new snow this week and none in the forecast.');
+  if (g >= 6 && g < 12) add(42, `Picked up ${g}″ of new snow this week.`);
+  if (a.forecast && f >= 6 && f < 15 && !(soon != null && soon >= 8)) add(40, `About ${f}″ in the 7-day forecast.`);
+  if (!notes.length) add(0, depth >= 30 ? 'Good base. Off-trail riding is possible in deeper spots.' : 'Conditions are steady this week.');
+  return notes.sort((x, y) => y[0] - x[0]).slice(0, 2).map(n => n[1]).join(' ');
 }
 
 // ---- state ----
