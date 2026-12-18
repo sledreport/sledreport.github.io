@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=9';
+import { areaInputs, score, verdict } from './score.js?v=10';
 
 // ---- settings you can change ----
 const TIP_URL = 'https://venmo.com/u/sled-report'; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -39,19 +39,28 @@ const fmtHrs = h => (h == null ? '' : h < 1 ? 'under 1 hr' : `~${Math.round(h)} 
 const inch = v => (v == null ? '–' : `${Math.round(v)}″`);
 const hash = s => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 
-// ---- the one-liner on each area ----
-function quip(a, s, fcTotal) {
+// ---- the conditions summary on each area ----
+function summary(a, fcTotal) {
   const { depth, gain, pct } = a.inputs;
-  const pick = arr => arr[hash(a.id + (window.__day || '')) % arr.length];
-  const d = Math.round(depth), f = Math.round(fcTotal || 0), g = Math.round(gain);
-  if (depth < 12) return pick([`${d} inches on the ground. That's not a ride, that's a lawn with ambitions.`, `Only ${d} inches. Your skid plate would be doing most of the talking.`, `${d} inches. Leave the sled home and go ice fishing.`]);
-  if (s.total >= 70 && f >= 12) return pick([`Load the trailer — ${d} inches down and about ${f} more on the way.`, `${d}-inch base with ${f} inches forecast. Call in sick accordingly.`]);
-  if (s.total >= 70) return pick([`${d}-inch base and the snowpack's ${pct ?? '–'}% of normal. This is the one.`, `Solid ${d} inches on the ground. Quit reading and start packing.`]);
-  if (f >= 15) return pick([`A real storm is coming — about ${f} inches forecast. Check back in a few days.`, `Thin now at ${d} inches, but ${f} more is on the way. Keep the trailer hitched.`]);
-  if (g <= 1) return pick([`Hasn't snowed in a week. ${d} inches and holding, like leftovers in the fridge.`, `${d} inches and no new snow lately. Trails fine, powder not.`]);
-  if (pct != null && pct < 65) return pick([`Snowpack's only ${pct}% of normal. Trails yes, hero lines no.`, `${d} inches but just ${pct}% of normal. Stay on the trail and stay humble.`]);
-  if (s.total >= 55) return pick([`${d} inches and gained ${g} this week. Good trail riding, off-trail is still thin.`, `Decent at ${d} inches. One more storm and this jumps the line.`]);
-  return pick([`${d} inches and ${g} new this week. Basically a dusting with ambition.`, `Not there yet at ${d} inches. Wax something and wait.`]);
+  const d = Math.round(depth), g = Math.round(gain), f = Math.round(fcTotal || 0);
+  const out = [];
+  if (depth < 12) out.push(`Very thin base at ${d}″. Expect rocks and limited grooming.`);
+  else if (depth < 18) out.push(`Thin base at ${d}″. Stick to groomed trails.`);
+  else if (depth < 30) out.push(`${d}″ base is enough for trail riding; off the trail is still thin.`);
+  else if (depth < 48) out.push(`Good ${d}″ base for trails; off-trail riding is possible in deeper spots.`);
+  else out.push(`Deep ${d}″ base. Off-trail riding is open.`);
+  if (pct != null) out.push(pct < 70 ? `Snowpack is below normal for the date (${pct}%).` : pct > 110 ? `Snowpack is above normal for the date (${pct}%).` : `Snowpack is near normal for the date (${pct}%).`);
+  if (g >= 6) out.push(`Picked up ${g}″ of new snow this week.`);
+  else if (g <= 1) out.push('No new snow this week.');
+  const soon = a.forecast?.d1_2;
+  if (a.forecast) {
+    if (soon != null && soon >= 4) out.push(`About ${Math.round(soon)}″ expected in the next 2 days.`);
+    else if (f >= 10) out.push(`About ${f}″ in the 7-day forecast.`);
+    else if (f < 2) out.push('Little or no snow in the forecast.');
+  }
+  const l = a.avy?.level;
+  if (l >= 3) out.push(`Avalanche danger is ${AVYLVL[l][0]}. Check the forecast before leaving the trail.`);
+  return out.join(' ');
 }
 
 // ---- state ----
@@ -80,21 +89,12 @@ function visible() {
   return list.sort(by[sortBy] || by.score);
 }
 
-const AVYLVL = { 1: ['Low', '#50b848', 'check'], 2: ['Moderate', '#fff200', 'one'], 3: ['Considerable', '#f7941e', 'two'], 4: ['High', '#ed1c24', 'x'], 5: ['Extreme', '#231f20', 'x'] };
-function avyIcon(level) {
-  const [name, fill, mark] = AVYLVL[level];
-  const ink = level === 5 ? '#ed1c24' : '#111';
-  const marks = {
-    check: `<path d="M11 21 l4 4 l7 -9" fill="none" stroke="${ink}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`,
-    one: `<rect x="15.2" y="11" width="3.6" height="10" rx="1.6" fill="${ink}"/><circle cx="17" cy="25" r="2" fill="${ink}"/>`,
-    two: `<rect x="11.7" y="11" width="3.6" height="10" rx="1.6" fill="${ink}"/><circle cx="13.5" cy="25" r="2" fill="${ink}"/><rect x="18.7" y="11" width="3.6" height="10" rx="1.6" fill="${ink}"/><circle cx="20.5" cy="25" r="2" fill="${ink}"/>`,
-    x: `<path d="M12 12 L22 22 M22 12 L12 22" stroke="${ink}" stroke-width="3.4" stroke-linecap="round" transform="translate(0 1)"/>`,
-  };
-  return `<svg class="avy" viewBox="0 0 34 34" width="30" height="30" role="img" aria-label="Avalanche danger ${level}, ${name}"><title>Avalanche danger ${level} – ${name}</title><path d="M17 1.5 L32.5 17 L17 32.5 L1.5 17 Z" fill="${fill}" stroke="#111" stroke-width="1.6" stroke-linejoin="round"/>${marks[mark]}</svg>`;
-}
+const AVYLVL = { 1: ['Low', '#50b848', '#0f1b2d'], 2: ['Moderate', '#fff200', '#0f1b2d'], 3: ['Considerable', '#f7941e', '#0f1b2d'], 4: ['High', '#ed1c24', '#ffffff'], 5: ['Extreme', '#231f20', '#ffffff'] };
 function avyPill(a) {
   const l = a.avy?.level;
-  return AVYLVL[l] ? `<span class="avyw">${avyIcon(l).replace('width="30" height="30"', 'width="24" height="24"')}<span>${AVYLVL[l][0]}</span></span>` : '';
+  if (!AVYLVL[l]) return '';
+  const [name, bg, fg] = AVYLVL[l];
+  return `<span class="avy" style="background:${bg};color:${fg}" title="Avalanche danger ${l} – ${name}">Avy ${l} · ${name}</span>`;
 }
 
 function spark(st) {
@@ -121,7 +121,7 @@ function row(a, i) {
 <button class="star" type="button" data-star aria-pressed="${favs.has(a.id)}" aria-label="${favs.has(a.id) ? 'Remove ' : 'Add '}${esc(a.name)} ${favs.has(a.id) ? 'from' : 'to'} favorites">${favs.has(a.id) ? '★' : '☆'}</button>
 </div>
 <div class="more">
- <p class="quip">${esc(quip(a, s, a.fcTotal))}</p>
+ <p class="quip">${esc(summary(a, a.fcTotal))}</p>
  <div class="bar" aria-hidden="true">${segs}</div>
  <div class="key"><span style="--c:var(--ice)">Base</span><span style="--c:var(--mut)">vs. normal${a.inputs.pct != null ? ' ' + a.inputs.pct + '%' : ''}</span><span style="--c:var(--wait)">Last 7 days</span><span style="--c:var(--fc)">Forecast${fc ? ` ${inch(fc.d1_5)} + ${inch(fc.d6_7)}` : ' missing'}</span></div>
  <p class="sub" style="margin:10px 0 0">${esc(a.sub)}</p>
