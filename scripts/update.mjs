@@ -111,6 +111,41 @@ async function nwsForecast(lat, lon) {
   return { ...sumSnow(vals), link: `https://forecast.weather.gov/MapClick.php?lat=${lat.toFixed(4)}&lon=${lon.toFixed(4)}` };
 }
 
+// ---------- Avalanche danger (avalanche.org national map layer) ----------
+function inRing(x, y, ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+function polys(g) { return g?.type === 'Polygon' ? [g.coordinates] : g?.type === 'MultiPolygon' ? g.coordinates : []; }
+function inFeature(lon, lat, f) {
+  return polys(f.geometry).some(p => inRing(lon, lat, p[0]) && !p.slice(1).some(h => inRing(lon, lat, h)));
+}
+function nearKm(lon, lat, f) {
+  let best = Infinity;
+  for (const p of polys(f.geometry)) for (const [x, y] of p[0]) {
+    const dx = (x - lon) * 111 * Math.cos(lat * Math.PI / 180), dy = (y - lat) * 111;
+    best = Math.min(best, Math.hypot(dx, dy));
+  }
+  return best;
+}
+export function avyFor(points, layer) {
+  const feats = layer?.features || [];
+  let f = null;
+  for (const [lat, lon] of points) { f = feats.find(ft => inFeature(lon, lat, ft)); if (f) break; }
+  if (!f && points.length) {
+    const [lat, lon] = points[0];
+    const near = feats.map(ft => [ft, nearKm(lon, lat, ft)]).sort((a, b) => a[1] - b[1])[0];
+    if (near && near[1] <= 25) f = near[0];
+  }
+  if (!f) return null;
+  const p = f.properties || {};
+  return { level: p.off_season ? null : (p.danger_level ?? null), danger: p.danger || null, zone: p.name || null, center: p.center || null, link: p.link || p.center_link || null, off: !!p.off_season };
+}
+
 // ---------- main ----------
 async function main() {
   const areas = JSON.parse(await readFile(new URL('areas.json', ROOT), 'utf8'));
@@ -119,6 +154,9 @@ async function main() {
   const prevById = Object.fromEntries((prev.areas || []).map(a => [a.id, a]));
   const problems = [];
   const out = [];
+  let avyLayer = null;
+  try { avyLayer = await get('https://api.avalanche.org/v2/public/products/map-layer', { json: true }); }
+  catch (e) { problems.push(`avalanche map: ${e.message}`); }
 
   for (const area of areas) {
     const stations = [];
@@ -139,6 +177,7 @@ async function main() {
       try { fc = await nwsForecast(pt.lat, pt.lon); }
       catch (e) { problems.push(`${area.id} forecast: ${e.message}`); }
     }
+    const avy = avyLayer ? avyFor(stations.filter(s => s.lat != null).sort((a, b) => b.w - a.w).map(s => [s.lat, s.lon]), avyLayer) : (prevById[area.id]?.avy ?? null);
     const inp = areaInputs({ stations });
     const sc = score(inp, fc);
     out.push({
@@ -147,6 +186,7 @@ async function main() {
       lat: pt?.lat ?? prevById[area.id]?.lat ?? null,
       lon: pt?.lon ?? prevById[area.id]?.lon ?? null,
       forecast: fc,
+      avy,
       inputs: inp,
       score: sc ? sc.total : null,
       verdict: sc ? verdict(sc.total).key : null,
@@ -154,7 +194,7 @@ async function main() {
     if (!MOCK) await new Promise(r => setTimeout(r, 300));
   }
 
-  const data = { updated: new Date().toISOString(), sources: { snowpack: 'USDA NRCS SNOTEL', forecast: 'National Weather Service' }, problems, areas: out };
+  const data = { updated: new Date().toISOString(), sources: { snowpack: 'USDA NRCS SNOTEL', forecast: 'National Weather Service', avalanche: 'avalanche.org' }, problems, areas: out };
   await writeFile(new URL('data.json', ROOT), JSON.stringify(data, null, 1) + '\n');
   console.log(`Wrote ${out.length} areas. ${problems.length} problems.`);
   for (const p of problems) console.log(' -', p);

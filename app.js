@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=4';
+import { areaInputs, score, verdict } from './score.js?v=5';
 
 // ---- settings you can change ----
 const TIP_URL = null; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -80,6 +80,14 @@ function visible() {
   return list.sort(by[sortBy] || by.score);
 }
 
+const AVYLVL = { 1: ['Low', '#50b848', '#0f1b2d'], 2: ['Moderate', '#fff200', '#0f1b2d'], 3: ['Considerable', '#f7941e', '#0f1b2d'], 4: ['High', '#ed1c24', '#ffffff'], 5: ['Extreme', '#231f20', '#ffffff'] };
+function avyPill(a) {
+  const l = a.avy?.level;
+  if (!AVYLVL[l]) return '';
+  const [name, bg, fg] = AVYLVL[l];
+  return `<span class="avy" style="background:${bg};color:${fg}" title="Avalanche danger: ${l} ${name}${a.avy.zone ? ' — ' + esc(a.avy.zone) : ''}">Avy ${l} · ${name}</span>`;
+}
+
 function spark(st) {
   const d = (st.depth || []).filter(v => v != null);
   if (d.length < 2) return '';
@@ -98,7 +106,7 @@ function row(a, i) {
  <span class="badge ${a.v.key}" aria-label="Score ${s.total}">${s.total}</span>
  <span>
   <span class="nm">${esc(a.name)}</span> <span class="sub">${esc(a.state)}${a.drive != null ? ' · ' + fmtHrs(a.drive) : ''}</span>
-  <span class="stats" style="display:flex"><b class="v-${a.v.key}">${a.v.label}</b><span>Base <b>${inch(a.inputs.depth)}</b></span><span>Last 7d <b>+${inch(a.inputs.gain)}</b></span><span>Next 7d <b>${fc ? inch(a.fcTotal) : 'n/a'}</b></span></span>
+  <span class="stats" style="display:flex"><b class="v-${a.v.key}">${a.v.label}</b><span>Base <b>${inch(a.inputs.depth)}</b></span><span>Last 7d <b>+${inch(a.inputs.gain)}</b></span><span>Next 7d <b>${fc ? inch(a.fcTotal) : 'n/a'}</b></span>${avyPill(a)}</span>
  </span>
 </button>
 <button class="star" type="button" data-star aria-pressed="${favs.has(a.id)}" aria-label="${favs.has(a.id) ? 'Remove ' : 'Add '}${esc(a.name)} ${favs.has(a.id) ? 'from' : 'to'} favorites">${favs.has(a.id) ? '★' : '☆'}</button>
@@ -109,7 +117,7 @@ function row(a, i) {
  <div class="key"><span style="--c:var(--ice)">Base</span><span style="--c:var(--mut)">vs. normal${a.inputs.pct != null ? ' ' + a.inputs.pct + '%' : ''}</span><span style="--c:var(--wait)">Last 7 days</span><span style="--c:var(--fc)">Forecast${fc ? ` ${inch(fc.d1_5)} + ${inch(fc.d6_7)}` : ' missing'}</span></div>
  <p class="sub" style="margin:10px 0 0">${esc(a.sub)}</p>
  <div class="sts">${a.stations.map(st => `<div class="st"><span><a href="https://wcc.sc.egov.usda.gov/nwcc/site?sitenum=${Number(String(st.id).split(':')[0])}">${esc(st.name || st.id)}</a>${st.elev ? ` · ${Number(st.elev).toLocaleString()} ft` : ''}<br><span class="sub">${inch((st.depth || []).filter(v => v != null).at(-1))} now${st.pct != null ? ` · ${Number(st.pct)}% of normal` : ''}${st.stale ? ' · old reading' : ''}</span></span>${spark(st)}</div>`).join('')}</div>
- <div class="links">${fc?.link ? `<a href="${esc(safe(fc.link))}">NWS forecast</a>` : ''}${av ? `<a href="${esc(safe(av[1]))}">${esc(av[0])}</a>` : '<span class="sub">No avalanche center covers this range</span>'}</div>
+ <div class="links">${fc?.link ? `<a href="${esc(safe(fc.link))}">NWS forecast</a>` : ''}${a.avy?.link ? `<a href="${esc(safe(a.avy.link))}">${esc(a.avy.zone ? a.avy.zone + ' avalanche forecast' : 'Avalanche forecast')}</a>` : av ? `<a href="${esc(safe(av[1]))}">${esc(av[0])}</a>` : '<span class="sub">No avalanche center covers this range</span>'}</div>
 </div>
 </li>`;
 }
