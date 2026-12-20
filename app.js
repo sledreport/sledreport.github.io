@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=11';
+import { areaInputs, score, verdict } from './score.js?v=12';
 
 // ---- settings you can change ----
 const TIP_URL = 'https://venmo.com/u/sled-report'; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set

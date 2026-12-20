@@ -36,6 +36,6 @@ export function score(inp, fc) {
 
 export function verdict(t) {
   if (t >= 70) return { key: 'go', label: 'Go' };
-  if (t >= 55) return { key: 'trail', label: 'Trail riding' };
+  if (t >= 55) return { key: 'trail', label: 'Rideable' };
   return { key: 'wait', label: 'Wait' };
 }
