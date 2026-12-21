@@ -1,4 +1,4 @@
-import { areaInputs, score, verdict } from './score.js?v=12';
+import { areaInputs, score, verdict } from './score.js?v=13';
 
 // ---- settings you can change ----
 const TIP_URL = 'https://venmo.com/u/sled-report'; // e.g. 'https://buymeacoffee.com/yourname' — the tip section shows once this is set
@@ -46,20 +46,20 @@ function summary(a, fcTotal) {
   const soon = a.forecast?.d1_2 ?? null, l = a.avy?.level;
   const notes = [];
   const add = (p, t) => notes.push([p, t]);
-  if (l >= 4) add(100, `${AVYLVL[l][0]} avalanche danger. Stay on the trail.`);
+  if (l >= 4) add(100, `${AVYLVL[l][0]} avalanche danger. Stay out of avalanche terrain.`);
   if (soon != null && soon >= 8) add(90, `Big storm coming, about ${Math.round(soon)}″ in the next 2 days.`);
   if (depth < 12) add(85, 'Very thin base. Expect rocks and limited grooming.');
   if (g >= 12) add(80, `Picked up ${g}″ of fresh snow this week.`);
-  if (l === 3) add(70, 'Considerable avalanche danger. Check the forecast before leaving the trail.');
+  if (l === 3) add(70, 'Considerable avalanche danger. Check the forecast before riding steep slopes.');
   if (a.forecast && f >= 15 && !(soon != null && soon >= 8)) add(65, `About ${f}″ in the 7-day forecast.`);
   if (pct != null && pct < 65) add(60, `Snowpack is well below normal for the date (${pct}%).`);
-  if (depth >= 48) add(55, 'Deep base. Off-trail is open.');
-  else if (depth >= 18 && depth < 30) add(50, 'Trails are rideable; off the trail is still thin.');
-  else if (depth >= 12 && depth < 18) add(50, 'Thin base, so stick to groomed trails.');
+  if (depth >= 48) add(55, 'Deep base. Powder riding is open.');
+  else if (depth >= 18 && depth < 30) add(50, 'Rideable, but the powder is still thin.');
+  else if (depth >= 12 && depth < 18) add(50, 'Thin base, so stick to groomed routes.');
   if (g <= 1 && a.forecast && f < 2) add(45, 'No new snow this week and none in the forecast.');
   if (g >= 6 && g < 12) add(42, `Picked up ${g}″ of new snow this week.`);
   if (a.forecast && f >= 6 && f < 15 && !(soon != null && soon >= 8)) add(40, `About ${f}″ in the 7-day forecast.`);
-  if (!notes.length) add(0, depth >= 30 ? 'Good base. Off-trail riding is possible in deeper spots.' : 'Conditions are steady this week.');
+  if (!notes.length) add(0, depth >= 30 ? 'Good base. Powder riding is possible in deeper spots.' : 'Conditions are steady this week.');
   return notes.sort((x, y) => y[0] - x[0]).slice(0, 2).map(n => n[1]).join(' ');
 }
 
@@ -141,7 +141,7 @@ function render() {
   const best = [...list].sort((x, y) => y.s.total - x.s.total)[0];
   const where = from && maxDrive < 20 ? ` within ${maxDrive} hours` : '';
   $('#headline').textContent = !best ? 'Nothing matches your filters'
-    : go.length >= 2 ? `${go[0].name} and ${go[1].name} lead${where} — load the trailer`
+    : go.length >= 2 ? `${go[0].name} and ${go[1].name} lead${where} — time to load up`
     : go.length === 1 ? `${go[0].name} is the call${where} at ${go[0].s.total}`
     : `Nothing's a Go yet${where} — ${best.name} is closest at ${best.s.total}`;
 }
