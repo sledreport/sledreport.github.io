@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:54:17.997Z",
+ "updated": "2026-12-27T01:14:11.934Z",
  "sources": {
   "snowpack": "USDA NRCS SNOTEL",
   "forecast": "National Weather Service",
@@ -68,9 +68,9 @@
    "lat": 40.5374,
    "lon": -106.67655,
    "forecast": {
-    "d1_2": 3.2,
-    "d1_5": 3.4,
-    "d6_7": 1.2,
+    "d1_2": 0.2,
+    "d1_5": 0.2,
+    "d6_7": 0.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.5374&lon=-106.6766"
    },
    "avy": {
@@ -86,7 +86,7 @@
     "gain": 1.5,
     "pct": 59
    },
-   "score": 43,
+   "score": 38,
    "verdict": "wait"
   },
   {
@@ -125,9 +125,9 @@
    "lat": 40.53285,
    "lon": -105.88747,
    "forecast": {
-    "d1_2": 1.5,
-    "d1_5": 1.5,
-    "d6_7": 0.1,
+    "d1_2": 0.9,
+    "d1_5": 0.9,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.5329&lon=-105.8875"
    },
    "avy": {
@@ -143,7 +143,7 @@
     "gain": 0,
     "pct": 76
    },
-   "score": 32,
+   "score": 31,
    "verdict": "wait"
   },
   {
@@ -207,8 +207,8 @@
    "lat": 40.34734,
    "lon": -106.0952,
    "forecast": {
-    "d1_2": 0.2,
-    "d1_5": 0.2,
+    "d1_2": 0.1,
+    "d1_5": 0.1,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.3473&lon=-106.0952"
    },
@@ -289,8 +289,8 @@
    "lat": 39.48917,
    "lon": -106.17154,
    "forecast": {
-    "d1_2": 0.5,
-    "d1_5": 0.5,
+    "d1_2": 0.6,
+    "d1_5": 0.6,
     "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.4892&lon=-106.1715"
    },
@@ -371,9 +371,9 @@
    "lat": 39.05738,
    "lon": -108.05756,
    "forecast": {
-    "d1_2": 0.6,
-    "d1_5": 1.3,
-    "d6_7": 4.6,
+    "d1_2": 0,
+    "d1_5": 0,
+    "d6_7": 3.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0574&lon=-108.0576"
    },
    "avy": {
@@ -389,7 +389,7 @@
     "gain": 0.5,
     "pct": 70
    },
-   "score": 39,
+   "score": 37,
    "verdict": "wait"
   },
   {
@@ -428,9 +428,9 @@
    "lat": 39.01467,
    "lon": -107.04933,
    "forecast": {
-    "d1_2": 0.5,
-    "d1_5": 2.1,
-    "d6_7": 5.3,
+    "d1_2": 0,
+    "d1_5": 0.3,
+    "d6_7": 2.3,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0147&lon=-107.0493"
    },
    "avy": {
@@ -446,8 +446,8 @@
     "gain": 2,
     "pct": 81
    },
-   "score": 56,
-   "verdict": "trail"
+   "score": 52,
+   "verdict": "wait"
   },
   {
    "id": "monarch-pass",
@@ -485,9 +485,9 @@
    "lat": 38.48864,
    "lon": -106.33967,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 0.1,
-    "d6_7": 0.1,
+    "d1_2": 0,
+    "d1_5": 0,
+    "d6_7": 0.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=38.4886&lon=-106.3397"
    },
    "avy": {
@@ -503,7 +503,7 @@
     "gain": 1,
     "pct": 98
    },
-   "score": 41,
+   "score": 42,
    "verdict": "wait"
   },
   {
@@ -543,8 +543,8 @@
    "lon": -107.71389,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0.3,
-    "d6_7": 4.7,
+    "d1_5": 0.1,
+    "d6_7": 8.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.8917&lon=-107.7139"
    },
    "avy": {
@@ -560,7 +560,7 @@
     "gain": 4,
     "pct": 127
    },
-   "score": 64,
+   "score": 67,
    "verdict": "trail"
   },
   {
@@ -601,7 +601,7 @@
    "forecast": {
     "d1_2": 0,
     "d1_5": 0.2,
-    "d6_7": 5.5,
+    "d6_7": 9.6,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.4790&lon=-106.8023"
    },
    "avy": {
@@ -617,7 +617,7 @@
     "gain": 4,
     "pct": 96
    },
-   "score": 65,
+   "score": 68,
    "verdict": "trail"
   },
   {
@@ -681,9 +681,9 @@
    "lat": 41.36038,
    "lon": -106.23038,
    "forecast": {
-    "d1_2": 1.4,
-    "d1_5": 1.4,
-    "d6_7": 0.2,
+    "d1_2": 1,
+    "d1_5": 1,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.3604&lon=-106.2304"
    },
    "avy": {
@@ -699,7 +699,7 @@
     "gain": 3,
     "pct": 86
    },
-   "score": 49,
+   "score": 48,
    "verdict": "wait"
   },
   {
@@ -738,9 +738,9 @@
    "lat": 41.11179,
    "lon": -107.17043,
    "forecast": {
-    "d1_2": 2.2,
-    "d1_5": 2.5,
-    "d6_7": 1.5,
+    "d1_2": 0.7,
+    "d1_5": 0.7,
+    "d6_7": 0.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.1118&lon=-107.1704"
    },
    "avy": {
@@ -756,7 +756,7 @@
     "gain": 1,
     "pct": 75
    },
-   "score": 34,
+   "score": 31,
    "verdict": "wait"
   },
   {
@@ -795,9 +795,9 @@
    "lat": 43.74902,
    "lon": -110.0578,
    "forecast": {
-    "d1_2": 2.2,
-    "d1_5": 6.4,
-    "d6_7": 4.5,
+    "d1_2": 2.1,
+    "d1_5": 5.3,
+    "d6_7": 1.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=43.7490&lon=-110.0578"
    },
    "avy": {
@@ -813,7 +813,7 @@
     "gain": 6,
     "pct": 81
    },
-   "score": 62,
+   "score": 59,
    "verdict": "trail"
   },
   {
@@ -877,9 +877,9 @@
    "lat": 42.52516,
    "lon": -110.66148,
    "forecast": {
-    "d1_2": 1.7,
-    "d1_5": 11.1,
-    "d6_7": 9.1,
+    "d1_2": 2.8,
+    "d1_5": 6.4,
+    "d6_7": 3.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.5252&lon=-110.6615"
    },
    "avy": {
@@ -895,8 +895,8 @@
     "gain": 7,
     "pct": 87
    },
-   "score": 73,
-   "verdict": "go"
+   "score": 64,
+   "verdict": "trail"
   },
   {
    "id": "lander",
@@ -934,9 +934,9 @@
    "lat": 42.69525,
    "lon": -108.89572,
    "forecast": {
-    "d1_2": 0.2,
-    "d1_5": 1.2,
-    "d6_7": 2.1,
+    "d1_2": 0.3,
+    "d1_5": 1.1,
+    "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.6953&lon=-108.8957"
    },
    "avy": null,
@@ -945,7 +945,7 @@
     "gain": 1,
     "pct": 58
    },
-   "score": 25,
+   "score": 24,
    "verdict": "wait"
   },
   {
@@ -984,9 +984,9 @@
    "lat": 44.67881,
    "lon": -107.5811,
    "forecast": {
-    "d1_2": 0.9,
-    "d1_5": 0.9,
-    "d6_7": 0.4,
+    "d1_2": 0.6,
+    "d1_5": 0.6,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.6788&lon=-107.5811"
    },
    "avy": {
@@ -1002,7 +1002,7 @@
     "gain": 3,
     "pct": 62
    },
-   "score": 34,
+   "score": 33,
    "verdict": "wait"
   },
   {
@@ -1141,9 +1141,9 @@
    "lat": 45.06235,
    "lon": -109.94488,
    "forecast": {
-    "d1_2": 2.6,
-    "d1_5": 4.6,
-    "d6_7": 2.1,
+    "d1_2": 2.2,
+    "d1_5": 2.4,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0624&lon=-109.9449"
    },
    "avy": {
@@ -1159,7 +1159,7 @@
     "gain": 8.8,
     "pct": 74
    },
-   "score": 60,
+   "score": 56,
    "verdict": "trail"
   },
   {
@@ -1223,9 +1223,9 @@
    "lat": 44.58623,
    "lon": -111.11627,
    "forecast": {
-    "d1_2": 4.2,
-    "d1_5": 11.4,
-    "d6_7": 8.3,
+    "d1_2": 4.1,
+    "d1_5": 12.8,
+    "d6_7": 6.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.5862&lon=-111.1163"
    },
    "avy": {
@@ -1281,8 +1281,8 @@
    "lon": -111.42692,
    "forecast": {
     "d1_2": 3.4,
-    "d1_5": 4,
-    "d6_7": 0.9,
+    "d1_5": 4.2,
+    "d6_7": 0.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.2741&lon=-111.4269"
    },
    "avy": {
@@ -1337,9 +1337,9 @@
    "lat": 47.27258,
    "lon": -113.75631,
    "forecast": {
-    "d1_2": 1.7,
-    "d1_5": 2.4,
-    "d6_7": 0.9,
+    "d1_2": 2.7,
+    "d1_5": 3.3,
+    "d6_7": 1.6,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.2726&lon=-113.7563"
    },
    "avy": {
@@ -1355,7 +1355,7 @@
     "gain": 8,
     "pct": 101
    },
-   "score": 70,
+   "score": 71,
    "verdict": "go"
   },
   {
@@ -1419,9 +1419,9 @@
    "lat": 44.53267,
    "lon": -111.41085,
    "forecast": {
-    "d1_2": 2.4,
-    "d1_5": 11.6,
-    "d6_7": 8.7,
+    "d1_2": 2,
+    "d1_5": 12.9,
+    "d6_7": 7.7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.5327&lon=-111.4108"
    },
    "avy": {
@@ -1437,7 +1437,7 @@
     "gain": 1.6,
     "pct": 65
    },
-   "score": 52,
+   "score": 53,
    "verdict": "wait"
   },
   {
@@ -1476,9 +1476,9 @@
    "lat": 46.63448,
    "lon": -114.58072,
    "forecast": {
-    "d1_2": 1,
-    "d1_5": 2.1,
-    "d6_7": 0.5,
+    "d1_2": 3,
+    "d1_5": 3.3,
+    "d6_7": 1.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=46.6345&lon=-114.5807"
    },
    "avy": {
@@ -1494,8 +1494,8 @@
     "gain": 9,
     "pct": 104
    },
-   "score": 68,
-   "verdict": "trail"
+   "score": 70,
+   "verdict": "go"
   },
   {
    "id": "lookout-pass",
@@ -1533,9 +1533,9 @@
    "lat": 47.45749,
    "lon": -115.70457,
    "forecast": {
-    "d1_2": 2,
-    "d1_5": 2.8,
-    "d6_7": 0.9,
+    "d1_2": 2.4,
+    "d1_5": 3.3,
+    "d6_7": 0.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.4575&lon=-115.7046"
    },
    "avy": {
@@ -1590,9 +1590,9 @@
    "lat": 44.30342,
    "lon": -115.23447,
    "forecast": {
-    "d1_2": 6.2,
-    "d1_5": 22.3,
-    "d6_7": 3.6,
+    "d1_2": 6.1,
+    "d1_5": 22.9,
+    "d6_7": 7.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.3034&lon=-115.2345"
    },
    "avy": {
@@ -1647,9 +1647,9 @@
    "lat": 45.04315,
    "lon": -116.13253,
    "forecast": {
-    "d1_2": 5.2,
-    "d1_5": 18.7,
-    "d6_7": 3.6,
+    "d1_2": 4.8,
+    "d1_5": 18.9,
+    "d6_7": 6.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0431&lon=-116.1325"
    },
    "avy": {
@@ -1665,7 +1665,7 @@
     "gain": 9,
     "pct": 119
    },
-   "score": 89,
+   "score": 91,
    "verdict": "go"
   },
   {
@@ -1704,9 +1704,9 @@
    "lat": 42.0505,
    "lon": -111.6012,
    "forecast": {
-    "d1_2": 2.6,
-    "d1_5": 13.7,
-    "d6_7": 15.8,
+    "d1_2": 2.4,
+    "d1_5": 9.5,
+    "d6_7": 9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.0505&lon=-111.6012"
    },
    "avy": {
@@ -1722,8 +1722,8 @@
     "gain": 2,
     "pct": 95
    },
-   "score": 72,
-   "verdict": "go"
+   "score": 63,
+   "verdict": "trail"
   },
   {
    "id": "logan-canyon",
@@ -1761,9 +1761,9 @@
    "lat": 41.89833,
    "lon": -111.62957,
    "forecast": {
-    "d1_2": 2.2,
-    "d1_5": 10,
-    "d6_7": 13.9,
+    "d1_2": 0.8,
+    "d1_5": 6.5,
+    "d6_7": 7.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
    },
    "avy": {
@@ -1779,8 +1779,8 @@
     "gain": 5,
     "pct": 75
    },
-   "score": 72,
-   "verdict": "go"
+   "score": 63,
+   "verdict": "trail"
   },
   {
    "id": "monte-cristo",
@@ -1818,9 +1818,9 @@
    "lat": 41.46547,
    "lon": -111.49688,
    "forecast": {
-    "d1_2": 1.2,
-    "d1_5": 7.8,
-    "d6_7": 11.5,
+    "d1_2": 0.2,
+    "d1_5": 6.2,
+    "d6_7": 6.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.4655&lon=-111.4969"
    },
    "avy": {
@@ -1836,7 +1836,7 @@
     "gain": 3,
     "pct": 89
    },
-   "score": 67,
+   "score": 61,
    "verdict": "trail"
   },
   {
@@ -1875,9 +1875,9 @@
    "lat": 40.678,
    "lon": -110.94873,
    "forecast": {
-    "d1_2": 1.2,
-    "d1_5": 7.1,
-    "d6_7": 12.7,
+    "d1_2": 0.2,
+    "d1_5": 4.1,
+    "d6_7": 10,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
    },
    "avy": {
@@ -1893,7 +1893,7 @@
     "gain": 3,
     "pct": 62
    },
-   "score": 52,
+   "score": 47,
    "verdict": "wait"
   },
   {
@@ -1932,9 +1932,9 @@
    "lat": 40.16483,
    "lon": -111.20665,
    "forecast": {
-    "d1_2": 0.7,
-    "d1_5": 3,
-    "d6_7": 6.5,
+    "d1_2": 0,
+    "d1_5": 1.2,
+    "d6_7": 5.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.1648&lon=-111.2066"
    },
    "avy": {
@@ -1950,7 +1950,7 @@
     "gain": 3,
     "pct": 68
    },
-   "score": 38,
+   "score": 35,
    "verdict": "wait"
   }
  ]
