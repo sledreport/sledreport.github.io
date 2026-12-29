@@ -1,11 +1,13 @@
 {
- "updated": "2026-12-28T13:15:28.674Z",
+ "updated": "2026-12-29T02:03:58.032Z",
  "sources": {
   "snowpack": "USDA NRCS SNOTEL",
   "forecast": "National Weather Service",
   "avalanche": "avalanche.org"
  },
- "problems": [],
+ "problems": [
+  "franklin-basin forecast: 503 https://api.weather.gov/gridpoints/PIH/131,7"
+ ],
  "areas": [
   {
    "id": "rabbit-ears",
@@ -69,8 +71,8 @@
    "lon": -106.67655,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0.4,
-    "d6_7": 8.5,
+    "d1_5": 0.7,
+    "d6_7": 8.6,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.5374&lon=-106.6766"
    },
    "avy": {
@@ -126,8 +128,8 @@
    "lon": -105.88747,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0,
-    "d6_7": 13.2,
+    "d1_5": 0.6,
+    "d6_7": 9.3,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.5329&lon=-105.8875"
    },
    "avy": {
@@ -143,7 +145,7 @@
     "gain": 1,
     "pct": 73
    },
-   "score": 40,
+   "score": 37,
    "verdict": "wait"
   },
   {
@@ -208,8 +210,8 @@
    "lon": -106.0952,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0,
-    "d6_7": 7.7,
+    "d1_5": 0.4,
+    "d6_7": 6.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.3473&lon=-106.0952"
    },
    "avy": {
@@ -225,7 +227,7 @@
     "gain": 2,
     "pct": 65
    },
-   "score": 30,
+   "score": 29,
    "verdict": "wait"
   },
   {
@@ -290,8 +292,8 @@
    "lon": -106.17154,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0,
-    "d6_7": 6.9,
+    "d1_5": 0.7,
+    "d6_7": 5.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.4892&lon=-106.1715"
    },
    "avy": {
@@ -371,9 +373,9 @@
    "lat": 39.05738,
    "lon": -108.05756,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 0.9,
-    "d6_7": 8.3,
+    "d1_2": 0,
+    "d1_5": 3.2,
+    "d6_7": 6.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0574&lon=-108.0576"
    },
    "avy": {
@@ -389,7 +391,7 @@
     "gain": 1,
     "pct": 67
    },
-   "score": 41,
+   "score": 42,
    "verdict": "wait"
   },
   {
@@ -428,9 +430,9 @@
    "lat": 39.01467,
    "lon": -107.04933,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 2.3,
-    "d6_7": 15.1,
+    "d1_2": 0.3,
+    "d1_5": 2.9,
+    "d6_7": 7.6,
     "link": "https://forecast.weather.gov/MapClick.php?lat=39.0147&lon=-107.0493"
    },
    "avy": {
@@ -446,7 +448,7 @@
     "gain": 3,
     "pct": 80
    },
-   "score": 64,
+   "score": 58,
    "verdict": "trail"
   },
   {
@@ -486,8 +488,8 @@
    "lon": -106.33967,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0,
-    "d6_7": 3.5,
+    "d1_5": 1.3,
+    "d6_7": 1.6,
     "link": "https://forecast.weather.gov/MapClick.php?lat=38.4886&lon=-106.3397"
    },
    "avy": {
@@ -503,7 +505,7 @@
     "gain": 3,
     "pct": 98
    },
-   "score": 47,
+   "score": 46,
    "verdict": "wait"
   },
   {
@@ -542,9 +544,9 @@
    "lat": 37.89168,
    "lon": -107.71389,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 2.7,
-    "d6_7": 10.2,
+    "d1_2": 0.3,
+    "d1_5": 7.7,
+    "d6_7": 4.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.8917&lon=-107.7139"
    },
    "avy": {
@@ -600,8 +602,8 @@
    "lon": -106.80234,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 2.1,
-    "d6_7": 8.8,
+    "d1_5": 8.1,
+    "d6_7": 2.4,
     "link": "https://forecast.weather.gov/MapClick.php?lat=37.4790&lon=-106.8023"
    },
    "avy": {
@@ -617,7 +619,7 @@
     "gain": 4,
     "pct": 93
    },
-   "score": 68,
+   "score": 69,
    "verdict": "trail"
   },
   {
@@ -682,8 +684,8 @@
    "lon": -106.23038,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0,
-    "d6_7": 10.3,
+    "d1_5": 0.2,
+    "d6_7": 7.7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.3604&lon=-106.2304"
    },
    "avy": {
@@ -699,7 +701,7 @@
     "gain": 7,
     "pct": 88
    },
-   "score": 61,
+   "score": 59,
    "verdict": "trail"
   },
   {
@@ -739,8 +741,8 @@
    "lon": -107.17043,
    "forecast": {
     "d1_2": 0,
-    "d1_5": 0,
-    "d6_7": 8.2,
+    "d1_5": 0.6,
+    "d6_7": 7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.1118&lon=-107.1704"
    },
    "avy": {
@@ -795,14 +797,14 @@
    "lat": 43.74902,
    "lon": -110.0578,
    "forecast": {
-    "d1_2": 0,
-    "d1_5": 3.7,
-    "d6_7": 2.4,
+    "d1_2": 2.2,
+    "d1_5": 13.9,
+    "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=43.7490&lon=-110.0578"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Togwotee Pass",
     "center": "Bridger-Teton Avalanche Center",
     "link": "https://bridgertetonavalanchecenter.org/forecasts/#/togwotee-pass",
@@ -813,8 +815,8 @@
     "gain": 8,
     "pct": 84
    },
-   "score": 63,
-   "verdict": "trail"
+   "score": 71,
+   "verdict": "go"
   },
   {
    "id": "greys-river",
@@ -877,14 +879,14 @@
    "lat": 42.52516,
    "lon": -110.66148,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 5.2,
-    "d6_7": 5.5,
+    "d1_2": 2.2,
+    "d1_5": 16.8,
+    "d6_7": 1.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.5252&lon=-110.6615"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Salt River and Wyoming Ranges",
     "center": "Bridger-Teton Avalanche Center",
     "link": "https://bridgertetonavalanchecenter.org/forecasts/#/salt-river-and-wyoming-ranges/",
@@ -895,8 +897,8 @@
     "gain": 8,
     "pct": 87
    },
-   "score": 65,
-   "verdict": "trail"
+   "score": 74,
+   "verdict": "go"
   },
   {
    "id": "lander",
@@ -927,25 +929,25 @@
       12,
       11
      ],
-     "pct": 54
+     "pct": 59
     }
    ],
    "av": null,
    "lat": 42.69525,
    "lon": -108.89572,
    "forecast": {
-    "d1_2": 0,
-    "d1_5": 1.7,
-    "d6_7": 1.9,
+    "d1_2": 0.5,
+    "d1_5": 4.8,
+    "d6_7": 0.3,
     "link": "https://forecast.weather.gov/MapClick.php?lat=42.6953&lon=-108.8957"
    },
    "avy": null,
    "inputs": {
     "depth": 11,
     "gain": 0,
-    "pct": 54
+    "pct": 59
    },
-   "score": 23,
+   "score": 26,
    "verdict": "wait"
   },
   {
@@ -977,7 +979,7 @@
       21,
       21
      ],
-     "pct": 59
+     "pct": 61
     }
    ],
    "av": null,
@@ -986,7 +988,7 @@
    "forecast": {
     "d1_2": 0,
     "d1_5": 0,
-    "d6_7": 1.9,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.6788&lon=-107.5811"
    },
    "avy": {
@@ -1000,9 +1002,9 @@
    "inputs": {
     "depth": 21,
     "gain": 2,
-    "pct": 59
+    "pct": 61
    },
-   "score": 32,
+   "score": 31,
    "verdict": "wait"
   },
   {
@@ -1068,7 +1070,7 @@
    "forecast": {
     "d1_2": 0,
     "d1_5": 0,
-    "d6_7": 2.4,
+    "d6_7": 1.7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.1077&lon=-103.9769"
    },
    "avy": null,
@@ -1077,7 +1079,7 @@
     "gain": 0.5,
     "pct": 59
    },
-   "score": 22,
+   "score": 21,
    "verdict": "wait"
   },
   {
@@ -1141,14 +1143,14 @@
    "lat": 45.06235,
    "lon": -109.94488,
    "forecast": {
-    "d1_2": 0,
-    "d1_5": 3.8,
-    "d6_7": 2.2,
+    "d1_2": 0.8,
+    "d1_5": 9.5,
+    "d6_7": 0,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0624&lon=-109.9449"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 3,
+    "danger": "considerable",
     "zone": "Cooke City",
     "center": "Gallatin NF Avalanche Center",
     "link": "https://www.mtavalanche.com/avalanche-forecast#/cooke-city/",
@@ -1159,7 +1161,7 @@
     "gain": 8,
     "pct": 74
    },
-   "score": 60,
+   "score": 64,
    "verdict": "trail"
   },
   {
@@ -1223,14 +1225,14 @@
    "lat": 44.58623,
    "lon": -111.11627,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 11.3,
-    "d6_7": 1.3,
+    "d1_2": 2.9,
+    "d1_5": 22,
+    "d6_7": 0.4,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.5862&lon=-111.1163"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Lionhead Area",
     "center": "Gallatin NF Avalanche Center",
     "link": "https://www.mtavalanche.com/avalanche-forecast#/lionhead-area/",
@@ -1241,8 +1243,8 @@
     "gain": 6.1,
     "pct": 68
    },
-   "score": 52,
-   "verdict": "wait"
+   "score": 62,
+   "verdict": "trail"
   },
   {
    "id": "big-sky",
@@ -1280,14 +1282,14 @@
    "lat": 45.27412,
    "lon": -111.42692,
    "forecast": {
-    "d1_2": 0,
-    "d1_5": 1.6,
-    "d6_7": 1.4,
+    "d1_2": 0.2,
+    "d1_5": 4,
+    "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.2741&lon=-111.4269"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 3,
+    "danger": "considerable",
     "zone": "Northern Madison Range",
     "center": "Gallatin NF Avalanche Center",
     "link": "https://www.mtavalanche.com/avalanche-forecast#/northern-madison-range/",
@@ -1298,7 +1300,7 @@
     "gain": 5,
     "pct": 97
    },
-   "score": 52,
+   "score": 54,
    "verdict": "wait"
   },
   {
@@ -1337,9 +1339,9 @@
    "lat": 47.27258,
    "lon": -113.75631,
    "forecast": {
-    "d1_2": 0,
-    "d1_5": 1.3,
-    "d6_7": 1.3,
+    "d1_2": 0.4,
+    "d1_5": 2.7,
+    "d6_7": 0.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.2726&lon=-113.7563"
    },
    "avy": {
@@ -1419,14 +1421,14 @@
    "lat": 44.53267,
    "lon": -111.41085,
    "forecast": {
-    "d1_2": 0.2,
-    "d1_5": 14.3,
-    "d6_7": 1.4,
+    "d1_2": 4.2,
+    "d1_5": 23.1,
+    "d6_7": 0.5,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.5327&lon=-111.4108"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Island Park",
     "center": "Gallatin NF Avalanche Center",
     "link": "https://www.mtavalanche.com/avalanche-forecast#/island-park/",
@@ -1437,7 +1439,7 @@
     "gain": 5.2,
     "pct": 67
    },
-   "score": 55,
+   "score": 63,
    "verdict": "trail"
   },
   {
@@ -1476,9 +1478,9 @@
    "lat": 46.63448,
    "lon": -114.58072,
    "forecast": {
-    "d1_2": 0,
-    "d1_5": 0.7,
-    "d6_7": 0.6,
+    "d1_2": 0.2,
+    "d1_5": 1.5,
+    "d6_7": 0.1,
     "link": "https://forecast.weather.gov/MapClick.php?lat=46.6345&lon=-114.5807"
    },
    "avy": {
@@ -1534,13 +1536,13 @@
    "lon": -115.70457,
    "forecast": {
     "d1_2": 0.1,
-    "d1_5": 1.7,
-    "d6_7": 0.9,
+    "d1_5": 0.5,
+    "d6_7": 0.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=47.4575&lon=-115.7046"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Silver Valley & Bitterroot Mountains",
     "center": "Idaho Panhandle Avalanche Center",
     "link": "https://www.idahopanhandleavalanche.org/forecasts/#/silver-valley-&-bitterroot-mountains/",
@@ -1551,7 +1553,7 @@
     "gain": 9,
     "pct": 113
    },
-   "score": 66,
+   "score": 64,
    "verdict": "trail"
   },
   {
@@ -1590,14 +1592,14 @@
    "lat": 44.30342,
    "lon": -115.23447,
    "forecast": {
-    "d1_2": 2.3,
-    "d1_5": 16.6,
-    "d6_7": 3.4,
+    "d1_2": 7.6,
+    "d1_5": 19.4,
+    "d6_7": 2.7,
     "link": "https://forecast.weather.gov/MapClick.php?lat=44.3034&lon=-115.2345"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Banner Summit",
     "center": "Sawtooth Avalanche Center",
     "link": "https://www.sawtoothavalanche.com/forecasts/avalanche/banner-summit",
@@ -1608,7 +1610,7 @@
     "gain": 15,
     "pct": 94
    },
-   "score": 86,
+   "score": 89,
    "verdict": "go"
   },
   {
@@ -1647,9 +1649,9 @@
    "lat": 45.04315,
    "lon": -116.13253,
    "forecast": {
-    "d1_2": 2.7,
-    "d1_5": 13.7,
-    "d6_7": 2.4,
+    "d1_2": 6.8,
+    "d1_5": 18.1,
+    "d6_7": 2.6,
     "link": "https://forecast.weather.gov/MapClick.php?lat=45.0431&lon=-116.1325"
    },
    "avy": {
@@ -1665,7 +1667,7 @@
     "gain": 9,
     "pct": 112
    },
-   "score": 84,
+   "score": 88,
    "verdict": "go"
   },
   {
@@ -1697,18 +1699,13 @@
       30,
       29
      ],
-     "pct": 194
+     "pct": 86
     }
    ],
    "av": "uac",
    "lat": 42.0505,
    "lon": -111.6012,
-   "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 10.3,
-    "d6_7": 7.6,
-    "link": "https://forecast.weather.gov/MapClick.php?lat=42.0505&lon=-111.6012"
-   },
+   "forecast": null,
    "avy": {
     "level": 2,
     "danger": "moderate",
@@ -1720,9 +1717,9 @@
    "inputs": {
     "depth": 29,
     "gain": 3,
-    "pct": 194
+    "pct": 86
    },
-   "score": 63,
+   "score": 58,
    "verdict": "trail"
   },
   {
@@ -1761,9 +1758,9 @@
    "lat": 41.89833,
    "lon": -111.62957,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 9.5,
-    "d6_7": 6.9,
+    "d1_2": 3.1,
+    "d1_5": 22.9,
+    "d6_7": 4.8,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.8983&lon=-111.6296"
    },
    "avy": {
@@ -1779,8 +1776,8 @@
     "gain": 4,
     "pct": 72
    },
-   "score": 62,
-   "verdict": "trail"
+   "score": 72,
+   "verdict": "go"
   },
   {
    "id": "monte-cristo",
@@ -1818,9 +1815,9 @@
    "lat": 41.46547,
    "lon": -111.49688,
    "forecast": {
-    "d1_2": 0.2,
-    "d1_5": 7.8,
-    "d6_7": 6.7,
+    "d1_2": 2.5,
+    "d1_5": 18.7,
+    "d6_7": 3.2,
     "link": "https://forecast.weather.gov/MapClick.php?lat=41.4655&lon=-111.4969"
    },
    "avy": {
@@ -1836,8 +1833,8 @@
     "gain": 4,
     "pct": 84
    },
-   "score": 61,
-   "verdict": "trail"
+   "score": 70,
+   "verdict": "go"
   },
   {
    "id": "uintas",
@@ -1868,21 +1865,21 @@
       23,
       22
      ],
-     "pct": 61
+     "pct": 62
     }
    ],
    "av": "uac",
    "lat": 40.678,
    "lon": -110.94873,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 9.3,
-    "d6_7": 8.1,
+    "d1_2": 1.6,
+    "d1_5": 19.9,
+    "d6_7": 2.4,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.6780&lon=-110.9487"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Uintas",
     "center": "Utah Avalanche Center",
     "link": "https://utahavalanchecenter.org/forecast/uintas",
@@ -1891,10 +1888,10 @@
    "inputs": {
     "depth": 22,
     "gain": 2,
-    "pct": 61
+    "pct": 62
    },
-   "score": 48,
-   "verdict": "wait"
+   "score": 55,
+   "verdict": "trail"
   },
   {
    "id": "strawberry",
@@ -1932,14 +1929,14 @@
    "lat": 40.16483,
    "lon": -111.20665,
    "forecast": {
-    "d1_2": 0.1,
-    "d1_5": 5.7,
-    "d6_7": 5.6,
+    "d1_2": 0.8,
+    "d1_5": 9.7,
+    "d6_7": 1.9,
     "link": "https://forecast.weather.gov/MapClick.php?lat=40.1648&lon=-111.2066"
    },
    "avy": {
-    "level": -1,
-    "danger": "no rating",
+    "level": 2,
+    "danger": "moderate",
     "zone": "Uintas",
     "center": "Utah Avalanche Center",
     "link": "https://utahavalanchecenter.org/forecast/uintas",
@@ -1950,7 +1947,7 @@
     "gain": 3,
     "pct": 64
    },
-   "score": 39,
+   "score": 40,
    "verdict": "wait"
   }
  ]
